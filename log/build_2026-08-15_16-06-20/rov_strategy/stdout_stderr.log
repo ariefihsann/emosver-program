@@ -1,0 +1,214 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:7[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__struct.hpp:25:1:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Knamespace[m[K’
+   25 | [01;31m[Knamespace[m[K std_msgs
+      | [01;31m[K^~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:8[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:30:20:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   30 |   ::std_msgs::msg::[01;31m[KFloat64[m[K data(::std_msgs::msg::Float64::_data_type arg)
+      |                    [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:37:20:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   37 |   ::std_msgs::msg::[01;31m[KFloat64[m[K msg_;
+      |                    [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:[m[K In constructor ‘[01m[Kstd_msgs::msg::builder::Init_Float64_data::Init_Float64_data()[m[K’:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:28:5:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[Kstd_msgs::msg::builder::Init_Float64_data[m[K’ does not have any field named ‘[01m[Kmsg_[m[K’
+   28 |   : [01;31m[Kmsg_[m[K(::rosidl_runtime_cpp::MessageInitialization::SKIP)
+      |     [01;31m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:[m[K At global scope:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:49:29:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   49 | auto build<::std_msgs::msg::[01;31m[KFloat64[m[K>()
+      |                             [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:49:6:[m[K [01;31m[Kerror: [m[Ktemplate-id ‘[01m[Kbuild<<expression error> >[m[K’ for ‘[01m[Kauto std_msgs::build()[m[K’ does not match any template declaration
+   49 | auto [01;31m[Kbuild<::std_msgs::msg::Float64>[m[K()
+      |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/int32_multi_array.hpp:8[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:3[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/int32_multi_array__builder.hpp:61:6:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Ktemplate<class MessageType> auto std_msgs::build()[m[K’
+   61 | auto [01;36m[Kbuild[m[K();
+      |      [01;36m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:5:1:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kuint8_t[m[K’
+    5 | [01;31m[Kuint8_t[m[K step_main = 1;
+      | [01;31m[K^~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:9[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:24:9:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ does not name a type
+   24 |   const [01;31m[KFloat64[m[K & msg,
+      |         [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:[m[K In function ‘[01m[Kvoid std_msgs::msg::to_flow_style_yaml(const int&, std::ostream&)[m[K’:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:31:48:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kdata[m[K’ in ‘[01m[Kmsg[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   31 |     rosidl_generator_traits::value_to_yaml(msg.[01;31m[Kdata[m[K, out);
+      |                                                [01;31m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:[m[K At global scope:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:37:9:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ does not name a type
+   37 |   const [01;31m[KFloat64[m[K & msg,
+      |         [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:[m[K In function ‘[01m[Kvoid std_msgs::msg::to_block_style_yaml(const int&, std::ostream&, size_t)[m[K’:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:46:48:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kdata[m[K’ in ‘[01m[Kmsg[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   46 |     rosidl_generator_traits::value_to_yaml(msg.[01;31m[Kdata[m[K, out);
+      |                                                [01;31m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:[m[K At global scope:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:51:34:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ does not name a type
+   51 | inline std::string to_yaml(const [01;31m[KFloat64[m[K & msg, bool use_flow_style = false)
+      |                                  [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:71:24:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   71 |   const std_msgs::msg::[01;31m[KFloat64[m[K & msg,
+      |                        [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:78:49:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   78 | inline std::string to_yaml(const std_msgs::msg::[01;31m[KFloat64[m[K & msg)
+      |                                                 [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:84:46:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   84 | inline const char * data_type<std_msgs::msg::[01;31m[KFloat64[m[K>()
+      |                                              [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:84:21:[m[K [01;31m[Kerror: [m[Ktemplate-id ‘[01m[Kdata_type<<expression error> >[m[K’ for ‘[01m[Kconst char* rosidl_generator_traits::data_type()[m[K’ does not match any template declaration
+   84 | inline const char * [01;31m[Kdata_type<std_msgs::msg::Float64>[m[K()
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:33[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:2[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:153:21:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Ktemplate<class T> const char* rosidl_generator_traits::data_type()[m[K’
+  153 | inline const char * [01;36m[Kdata_type[m[K();
+      |                     [01;36m[K^~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:9[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:90:41:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   90 | inline const char * name<std_msgs::msg::[01;31m[KFloat64[m[K>()
+      |                                         [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:90:21:[m[K [01;31m[Kerror: [m[Ktemplate-id ‘[01m[Kname<<expression error> >[m[K’ for ‘[01m[Kconst char* rosidl_generator_traits::name()[m[K’ does not match any template declaration
+   90 | inline const char * [01;31m[Kname<std_msgs::msg::Float64>[m[K()
+      |                     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__traits.hpp:15[m[K,
+                 from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:9[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:33[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:2[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:156:21:[m[K [01;36m[Knote: [m[Kcandidate is: ‘[01m[Ktemplate<class T> const char* rosidl_generator_traits::name()[m[K’
+  156 | inline const char * [01;36m[Kname[m[K();
+      |                     [01;36m[K^~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:9[m[K,
+                 from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:96:38:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   96 | struct has_fixed_size<std_msgs::msg::[01;31m[KFloat64[m[K>
+      |                                      [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:96:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   96 | struct has_fixed_size<std_msgs::msg::Float64[01;31m[K>[m[K
+      |                                             [01;31m[K^[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:100:40:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+  100 | struct has_bounded_size<std_msgs::msg::[01;31m[KFloat64[m[K>
+      |                                        [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:100:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  100 | struct has_bounded_size<std_msgs::msg::Float64[01;31m[K>[m[K
+      |                                               [01;31m[K^[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:104:34:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+  104 | struct is_message<std_msgs::msg::[01;31m[KFloat64[m[K>
+      |                                  [01;31m[K^~~~~~~[m[K
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:104:41:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  104 | struct is_message<std_msgs::msg::Float64[01;31m[K>[m[K
+      |                                         [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   23 | rclcpp::Subscription<std_msgs::msg::[01;31m[KFloat64[m[K>::SharedPtr heading_sub;
+      |                                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   23 | rclcpp::Subscription<std_msgs::msg::Float64[01;31m[K>[m[K::SharedPtr heading_sub;
+      |                                            [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:23:57:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kheading_sub[m[K’
+   23 | rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr [01;31m[Kheading_sub[m[K;
+      |                                                         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   24 | rclcpp::Subscription<std_msgs::msg::[01;31m[KFloat64[m[K>::SharedPtr altitude_sub;
+      |                                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   24 | rclcpp::Subscription<std_msgs::msg::Float64[01;31m[K>[m[K::SharedPtr altitude_sub;
+      |                                            [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:24:57:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kaltitude_sub[m[K’
+   24 | rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr [01;31m[Kaltitude_sub[m[K;
+      |                                                         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:119:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kheading_sub[m[K’ was not declared in this scope; did you mean ‘[01m[Kheading_pid[m[K’?
+  119 |     [01;31m[Kheading_sub[m[K =
+      |     [01;31m[K^~~~~~~~~~~[m[K
+      |     [32m[Kheading_pid[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:120:52:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+  120 |         g_node->create_subscription<std_msgs::msg::[01;31m[KFloat64[m[K>(
+      |                                                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:123:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+  123 |             [](const std_msgs::msg::[01;31m[KFloat64[m[K::SharedPtr msg)
+      |                                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:128:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+  128 |             })[01;31m[K;[m[K
+      |               [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:128:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+  128 |             })[01;31m[K;[m[K
+      |               [01;31m[K^[m[K
+      |               [32m[K)[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:120:60:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  120 |         g_node->create_subscription<std_msgs::msg::Float64>[01;36m[K([m[K
+      |                                                            [01;36m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:130:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kaltitude_sub[m[K’ was not declared in this scope
+  130 |     [01;31m[Kaltitude_sub[m[K =
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:131:52:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+  131 |         g_node->create_subscription<std_msgs::msg::[01;31m[KFloat64[m[K>(
+      |                                                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:134:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+  134 |             [](const std_msgs::msg::[01;31m[KFloat64[m[K::SharedPtr msg)
+      |                                     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:138:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+  138 |             })[01;31m[K;[m[K
+      |               [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:138:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+  138 |             })[01;31m[K;[m[K
+      |               [01;31m[K^[m[K
+      |               [32m[K)[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:131:60:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  131 |         g_node->create_subscription<std_msgs::msg::Float64>[01;36m[K([m[K
+      |                                                            [01;36m[K^[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:50:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   50 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+      |               [01;35m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:76: CMakeFiles/rov_strategy_node.dir/src/main.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

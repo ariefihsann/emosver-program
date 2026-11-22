@@ -1,0 +1,33 @@
+[0.014s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target rov_intelligent_node[0m
+[0.113s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[0.121s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[4.141s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(CommandData)[m[K’:
+[4.141s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:837:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kcontroller_handler[m[K’
+[4.141s]   837 |     switch (msg.[01;31m[Kcontroller_handler[m[K)
+[4.141s]       |                 [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.141s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:842:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kleft_x[m[K’
+[4.141s]   842 |             PWM_NEUTRAL + (-msg.[01;31m[Kleft_x[m[K) * PWM_RANGE);
+[4.141s]       |                                 [01;31m[K^~~~~~[m[K
+[4.141s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:846:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kleft_y[m[K’; did you mean ‘[01m[Kjoy_left_y[m[K’?
+[4.141s]   846 |             PWM_NEUTRAL + (msg.[01;31m[Kleft_y[m[K) * PWM_RANGE);
+[4.142s]       |                                [01;31m[K^~~~~~[m[K
+[4.142s]       |                                [32m[Kjoy_left_y[m[K
+[4.142s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:850:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kright_x[m[K’; did you mean ‘[01m[Kjoy_right_x[m[K’?
+[4.142s]   850 |             PWM_NEUTRAL + (-msg.[01;31m[Kright_x[m[K) * PWM_RANGE);
+[4.142s]       |                                 [01;31m[K^~~~~~~[m[K
+[4.142s]       |                                 [32m[Kjoy_right_x[m[K
+[4.142s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:854:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kright_y[m[K’; did you mean ‘[01m[Kjoy_right_y[m[K’?
+[4.142s]   854 |             PWM_NEUTRAL + (-msg.[01;31m[Kright_y[m[K) * PWM_RANGE);
+[4.142s]       |                                 [01;31m[K^~~~~~~[m[K
+[4.142s]       |                                 [32m[Kjoy_right_y[m[K
+[4.142s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:866:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kl2[m[K’
+[4.145s]   866 |         float l2_pressed = (1.0f - msg.[01;31m[Kl2[m[K) / 2.0f;
+[4.146s]       |                                        [01;31m[K^~[m[K
+[4.146s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:867:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kr2[m[K’
+[4.147s]   867 |         float r2_pressed = (1.0f - msg.[01;31m[Kr2[m[K) / 2.0f;
+[4.147s]       |                                        [01;31m[K^~[m[K
+[7.655s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[7.656s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[7.656s] gmake: *** [Makefile:146: all] Error 2
+[7.658s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4

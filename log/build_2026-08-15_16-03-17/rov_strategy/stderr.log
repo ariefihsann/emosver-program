@@ -1,0 +1,13 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:311:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kvoid wait_sec(float, int)[m[K’
+  311 | void [01;31m[Kwait_sec[m[K(float sec, int next_step) {
+      |      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:296:6:[m[K [01;36m[Knote: [m[K‘[01m[Kvoid wait_sec(float, int)[m[K’ previously defined here
+  296 | void [01;36m[Kwait_sec[m[K(float sec, int step) {
+      |      [01;36m[K^~~~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:50:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   50 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+      |               [01;35m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

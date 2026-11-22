@@ -1,0 +1,8 @@
+/usr/bin/ld: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o: warning: relocation against `embedded_sub' in read-only section `.text'
+/usr/bin/ld: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o: in function `strategy_init()':
+strategy.cpp:(.text+0x395): undefined reference to `embedded_sub'
+/usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:175: rov_strategy_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,12 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:263:59:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kcmd_data_[m[K’
+  263 |     cmd_data_.controller_handler = msg->controller_handler
+      |                                                           [01;31m[K^[m[K
+      |                                                           [32m[K;[m[K
+......
+  267 |     [32m[Kcmd_data_[m[K.joy_left_x = msg->left_x;
+      |     [32m[K~~~~~~~~~[m[K                                              
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,35 @@
+[0.036s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.136s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.245s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[0.245s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[4.108s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[4.108s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:54:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[4.108s]    54 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+[4.108s]       |               [01;35m[K^~~~~~~~~~~~~~[m[K
+[4.279s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid startegy_main_autonomous()[m[K’:
+[4.279s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kbreak[m[K’
+[4.279s]  2520 |         step_main = 19;startegy_emergency_test
+[4.279s]       |                                               [01;31m[K^[m[K
+[4.279s]       |                                               [32m[K;[m[K
+[4.279s]  2521 |         [32m[Kbreak[m[K;
+[4.280s]       |         [32m[K~~~~~[m[K                                  
+[4.280s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:24:[m[K [01;35m[Kwarning: [m[Kstatement is a reference, not call, to function ‘[01m[Kstartegy_emergency_test[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Waddress-Waddress]8;;[m[K]
+[4.280s]  2520 |         step_main = 19;[01;35m[Kstartegy_emergency_test[m[K
+[4.280s]       |                        [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.280s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:24:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[4.283s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid startegy_main_autonomous_test()[m[K’:
+[4.283s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2583:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kov_heading[m[K’ was not declared in this scope; did you mean ‘[01m[Krov_heading[m[K’?
+[4.283s]  2583 |         [01;31m[Kov_heading[m[K(target_deg_relative, 5);
+[4.283s]       |         [01;31m[K^~~~~~~~~~[m[K
+[4.283s]       |         [32m[Krov_heading[m[K
+[11.473s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid startegy_main_autonomous()[m[K’:
+[11.473s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:19:[m[K [01;35m[Kwarning: [m[Kthis statement may fall through [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-fallthrough=-Wimplicit-fallthrough=]8;;[m[K]
+[11.474s]  2520 |         [01;35m[Kstep_main = 19[m[K;startegy_emergency_test
+[11.474s]       |         [01;35m[K~~~~~~~~~~^~~~[m[K
+[11.474s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2523:5:[m[K [01;36m[Knote: [m[Khere
+[11.474s]  2523 |     [01;36m[Kcase[m[K 19:
+[11.474s]       |     [01;36m[K^~~~[m[K
+[12.042s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[12.042s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[12.043s] gmake: *** [Makefile:146: all] Error 2
+[12.045s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

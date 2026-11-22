@@ -1,0 +1,118 @@
+[0.030s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.076s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.105s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.186s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:22:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+[3.186s]     5 | rclcpp::Subscription<[01;31m[Ksensor_msgs[m[K::msg::Imu>::SharedPtr imu_sub;
+[3.186s]       |                      [01;31m[K^~~~~~~~~~~[m[K
+[3.186s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.186s]     5 | rclcpp::Subscription<sensor_msgs::msg::Imu[01;31m[K>[m[K::SharedPtr imu_sub;
+[3.186s]       |                                           [01;31m[K^[m[K
+[3.186s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.187s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.187s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.187s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:5:56:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kimu_sub[m[K’
+[3.187s]     5 | rclcpp::Subscription<sensor_msgs::msg::Imu>::SharedPtr [01;31m[Kimu_sub[m[K;
+[3.187s]       |                                                        [01;31m[K^~~~~~~[m[K
+[3.187s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.187s]     6 | rclcpp::Subscription<std_msgs::msg::[01;31m[KFloat64[m[K>::SharedPtr heading_sub;
+[3.187s]       |                                     [01;31m[K^~~~~~~[m[K
+[3.188s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.188s]     6 | rclcpp::Subscription<std_msgs::msg::Float64[01;31m[K>[m[K::SharedPtr heading_sub;
+[3.188s]       |                                            [01;31m[K^[m[K
+[3.188s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.188s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.188s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.188s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:6:57:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kheading_sub[m[K’
+[3.188s]     6 | rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr [01;31m[Kheading_sub[m[K;
+[3.188s]       |                                                         [01;31m[K^~~~~~~~~~~[m[K
+[3.191s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmavros_msgs[m[K’ was not declared in this scope
+[3.192s]     7 | rclcpp::Subscription<[01;31m[Kmavros_msgs[m[K::msg::Altitude>::SharedPtr altitude_sub;
+[3.192s]       |                      [01;31m[K^~~~~~~~~~~[m[K
+[3.192s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.192s]     7 | rclcpp::Subscription<mavros_msgs::msg::Altitude[01;31m[K>[m[K::SharedPtr altitude_sub;
+[3.192s]       |                                                [01;31m[K^[m[K
+[3.192s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.192s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.192s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:48:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.193s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:7:61:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kaltitude_sub[m[K’
+[3.193s]     7 | rclcpp::Subscription<mavros_msgs::msg::Altitude>::SharedPtr [01;31m[Kaltitude_sub[m[K;
+[3.193s]       |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+[3.204s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[3.204s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:36:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_sub[m[K’ was not declared in this scope
+[3.204s]    36 |     [01;31m[Kimu_sub[m[K =
+[3.204s]       |     [01;31m[K^~~~~~~[m[K
+[3.209s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:37:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+[3.209s]    37 |     g_node->create_subscription<[01;31m[Ksensor_msgs[m[K::msg::Imu>(
+[3.209s]       |                                 [01;31m[K^~~~~~~~~~~[m[K
+[3.209s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:37:13:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.210s]    37 |     g_node->[01;31m[Kcreate_subscription<sensor_msgs::msg::Imu>[m[K(
+[3.210s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.212s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:40:18:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+[3.212s]    40 |         [](const [01;31m[Ksensor_msgs[m[K::msg::Imu::SharedPtr msg)
+[3.212s]       |                  [01;31m[K^~~~~~~~~~~[m[K
+[3.212s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[3.212s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:57:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[3.212s]    57 |         })[01;31m[K;[m[K
+[3.212s]       |           [01;31m[K^[m[K
+[3.212s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[3.212s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:57:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.212s]    57 |         })[01;31m[K;[m[K
+[3.212s]       |           [01;31m[K^[m[K
+[3.213s]       |           [32m[K)[m[K
+[3.213s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:37:55:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.213s]    37 |     g_node->create_subscription<sensor_msgs::msg::Imu>[01;36m[K([m[K
+[3.213s]       |                                                       [01;36m[K^[m[K
+[3.217s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:59:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kheading_sub[m[K’ was not declared in this scope; did you mean ‘[01m[Kheading_deg[m[K’?
+[3.217s]    59 |     [01;31m[Kheading_sub[m[K =
+[3.217s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[3.217s]       |     [32m[Kheading_deg[m[K
+[3.217s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:60:52:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[3.218s]    60 |         g_node->create_subscription<std_msgs::msg::[01;31m[KFloat64[m[K>(
+[3.218s]       |                                                    [01;31m[K^~~~~~~[m[K
+[3.218s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:63:37:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat64[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+[3.218s]    63 |             [](const std_msgs::msg::[01;31m[KFloat64[m[K::SharedPtr msg)
+[3.218s]       |                                     [01;31m[K^~~~~~~[m[K
+[3.218s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[3.218s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:66:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[3.218s]    66 |             })[01;31m[K;[m[K
+[3.218s]       |               [01;31m[K^[m[K
+[3.218s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[3.218s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:66:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.219s]    66 |             })[01;31m[K;[m[K
+[3.219s]       |               [01;31m[K^[m[K
+[3.219s]       |               [32m[K)[m[K
+[3.219s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:60:60:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.219s]    60 |         g_node->create_subscription<std_msgs::msg::Float64>[01;36m[K([m[K
+[3.219s]       |                                                            [01;36m[K^[m[K
+[3.223s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:68:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kaltitude_sub[m[K’ was not declared in this scope
+[3.223s]    68 |     [01;31m[Kaltitude_sub[m[K =
+[3.223s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[3.229s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:69:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kmavros_msgs[m[K’ was not declared in this scope
+[3.229s]    69 |         g_node->create_subscription<[01;31m[Kmavros_msgs[m[K::msg::Altitude>(
+[3.229s]       |                                     [01;31m[K^~~~~~~~~~~[m[K
+[3.229s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:69:17:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.230s]    69 |         g_node->[01;31m[Kcreate_subscription<mavros_msgs::msg::Altitude>[m[K(
+[3.230s]       |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.233s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:72:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmavros_msgs[m[K’ does not name a type
+[3.233s]    72 |             [](const [01;31m[Kmavros_msgs[m[K::msg::Altitude::SharedPtr msg)
+[3.233s]       |                      [01;31m[K^~~~~~~~~~~[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:76:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[3.234s]    76 |             })[01;31m[K;[m[K
+[3.234s]       |               [01;31m[K^[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:76:15:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.234s]    76 |             })[01;31m[K;[m[K
+[3.234s]       |               [01;31m[K^[m[K
+[3.234s]       |               [32m[K)[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:69:64:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.234s]    69 |         g_node->create_subscription<mavros_msgs::msg::Altitude>[01;36m[K([m[K
+[3.234s]       |                                                                [01;36m[K^[m[K
+[3.235s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[3.235s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:93:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.235s]    93 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+[3.235s]       |               [01;35m[K~~~~~~^~~[m[K
+[5.810s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[5.810s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[5.810s] gmake: *** [Makefile:146: all] Error 2
+[5.812s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

@@ -1,0 +1,40 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:40:[m[K [01;31m[Kerror: [m[K‘[01m[KNavSatFix[m[K’ is not a member of ‘[01m[Ksensor_msgs::msg[m[K’
+   21 | rclcpp::Subscription<sensor_msgs::msg::[01;31m[KNavSatFix[m[K>::SharedPtr global_position_sub;
+      |                                        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   21 | rclcpp::Subscription<sensor_msgs::msg::NavSatFix[01;31m[K>[m[K::SharedPtr global_position_sub;
+      |                                                 [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:21:62:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kglobal_position_sub[m[K’
+   21 | clcpp::Subscription<sensor_msgs::msg::NavSatFix>::SharedPtr [01;31m[Kglobal_position_sub[m[K;
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:167:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kglobal_position_sub[m[K’ was not declared in this scope
+  167 |     [01;31m[Kglobal_position_sub[m[K =
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:168:51:[m[K [01;31m[Kerror: [m[K‘[01m[KNavSatFix[m[K’ is not a member of ‘[01m[Ksensor_msgs::msg[m[K’
+  168 |     g_node->create_subscription<sensor_msgs::msg::[01;31m[KNavSatFix[m[K>(
+      |                                                   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:171:36:[m[K [01;31m[Kerror: [m[K‘[01m[KNavSatFix[m[K’ in namespace ‘[01m[Ksensor_msgs::msg[m[K’ does not name a type
+  171 |         [](const sensor_msgs::msg::[01;31m[KNavSatFix[m[K::SharedPtr msg)
+      |                                    [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:185:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+  185 |         })[01;31m[K;[m[K
+      |           [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:185:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+  185 |         })[01;31m[K;[m[K
+      |           [01;31m[K^[m[K
+      |           [32m[K)[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:168:61:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+  168 |     g_node->create_subscription<sensor_msgs::msg::NavSatFix>[01;36m[K([m[K
+      |                                                             [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

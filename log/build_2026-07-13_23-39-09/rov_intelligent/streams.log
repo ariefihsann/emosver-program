@@ -1,0 +1,14 @@
+[0.013s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.058s] [35m[1mConsolidate compiler generated dependencies of target rov_intelligent_node[0m
+[0.081s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[0.081s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[2.988s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:813:32:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’
+[2.988s]   813 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::buildRCOverride(
+[2.989s]       |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[2.989s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:766:32:[m[K [01;36m[Knote: [m[K‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’ previously defined here
+[2.989s]   766 | mavros_msgs::msg::OverrideRCIn [01;36m[KRovIntelligent[m[K::buildRCOverride(
+[2.989s]       |                                [01;36m[K^~~~~~~~~~~~~~[m[K
+[5.950s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[5.950s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[5.951s] gmake: *** [Makefile:146: all] Error 2
+[5.953s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4

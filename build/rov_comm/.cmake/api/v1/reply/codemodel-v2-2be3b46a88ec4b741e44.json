@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-4277b2055e2a7aee24f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "rov_comm__py",
+					"jsonFile" : "directory-rov_comm__py-68d86a5a2d245e7674a8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/emosver/emosver_rov/build/rov_comm/rov_comm__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "rov_comm__rs",
+					"jsonFile" : "directory-rov_comm__rs-c5157e137f277a4a37b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/emosver/emosver_rov/build/rov_comm/rov_comm__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "rov_comm",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rov_comm_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rov_comm_egg-f97abb48f4b908b55d7b.json",
+					"name" : "ament_cmake_python_build_rov_comm_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rov_comm::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rov_comm-e6aa3f89c968a57928f2.json",
+					"name" : "ament_cmake_python_copy_rov_comm",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm-3fc1c0faa2a0b1bbf24f.json",
+					"name" : "rov_comm",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__cpp-1f4e6b03a63f5e0ce7eb.json",
+					"name" : "rov_comm__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rov_comm__py::@054b1e46f467ea908865",
+					"jsonFile" : "target-rov_comm__py-a2d52b340ae10efc9620.json",
+					"name" : "rov_comm__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_generator_c-e3dd74622b6bd9efe5e1.json",
+					"name" : "rov_comm__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_generator_py-784a9d85ac53c1f5a89f.json",
+					"name" : "rov_comm__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_c-c5f70c1e0bef2b6455ed.json",
+					"name" : "rov_comm__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_c__pyext-607beb8a2d5a748ac9a1.json",
+					"name" : "rov_comm__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_cpp-8e2c335c3d609e2bbaf4.json",
+					"name" : "rov_comm__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_fastrtps_c-b93207ad9401763c0dba.json",
+					"name" : "rov_comm__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_fastrtps_c__pyext-14d6e22e4d952628bdf8.json",
+					"name" : "rov_comm__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_fastrtps_cpp-ae0276a60b7a9c200b3f.json",
+					"name" : "rov_comm__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_introspection_c-0c5ff4425d6671bccae9.json",
+					"name" : "rov_comm__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_introspection_c__pyext-5fc4dce696ef2fd202f9.json",
+					"name" : "rov_comm__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm__rosidl_typesupport_introspection_cpp-a8153c174055ad6063db.json",
+					"name" : "rov_comm__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "rov_comm__rs::@970be6fdeda15e9bb502",
+					"jsonFile" : "target-rov_comm__rs-39a9c93777cf86d9d5ee.json",
+					"name" : "rov_comm__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rov_comm_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rov_comm_uninstall-d97b27f1d86409b03591.json",
+					"name" : "rov_comm_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-805001816f03dbe998dc.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/emosver/emosver_rov/build/rov_comm",
+		"source" : "/home/emosver/emosver_rov/rov_comm"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

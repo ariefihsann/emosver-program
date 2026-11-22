@@ -1,0 +1,14 @@
+[0.016s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.095s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[3.403s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’:
+[3.404s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:263:59:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kcmd_data_[m[K’
+[3.404s]   263 |     cmd_data_.controller_handler = msg->controller_handler
+[3.404s]       |                                                           [01;31m[K^[m[K
+[3.404s]       |                                                           [32m[K;[m[K
+[3.404s] ......
+[3.404s]   267 |     [32m[Kcmd_data_[m[K.joy_left_x = msg->left_x;
+[3.404s]       |     [32m[K~~~~~~~~~[m[K                                              
+[6.572s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[6.572s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[6.573s] gmake: *** [Makefile:146: all] Error 2
+[6.575s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4

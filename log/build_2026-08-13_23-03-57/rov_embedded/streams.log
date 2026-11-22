@@ -1,0 +1,25 @@
+[0.018s] Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.194s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_embedded_node.dir/src/main.cpp.o[0m
+[4.667s] [ 66%] [32m[1mLinking CXX executable rov_embedded_node[0m
+[4.916s] [100%] Built target rov_embedded_node
+[4.931s] Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[4.933s] Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_embedded
+[4.942s] -- Install configuration: ""
+[4.946s] -- Installing: /home/emosver/emosver_rov/install/rov_embedded/lib/rov_embedded/rov_embedded_node
+[4.946s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_embedded/lib/rov_embedded/rov_embedded_node" to ""
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/package_run_dependencies/rov_embedded
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/parent_prefix_path/rov_embedded
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/ament_prefix_path.sh
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/ament_prefix_path.dsv
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/path.sh
+[4.946s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/path.dsv
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.bash
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.sh
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.zsh
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.dsv
+[4.947s] -- Installing: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.dsv
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/packages/rov_embedded
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/cmake/rov_embeddedConfig.cmake
+[4.947s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/cmake/rov_embeddedConfig-version.cmake
+[4.948s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.xml
+[4.950s] Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_embedded

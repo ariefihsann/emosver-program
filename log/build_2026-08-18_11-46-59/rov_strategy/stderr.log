@@ -1,0 +1,20 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid startegy_main_autonomous()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kbreak[m[K’
+ 2520 |         step_main = 19;startegy_emergency_test
+      |                                               [01;31m[K^[m[K
+      |                                               [32m[K;[m[K
+ 2521 |         [32m[Kbreak[m[K;
+      |         [32m[K~~~~~[m[K                                  
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:24:[m[K [01;35m[Kwarning: [m[Kstatement is a reference, not call, to function ‘[01m[Kstartegy_emergency_test[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Waddress-Waddress]8;;[m[K]
+ 2520 |         step_main = 19;[01;35m[Kstartegy_emergency_test[m[K
+      |                        [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:24:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2520:19:[m[K [01;35m[Kwarning: [m[Kthis statement may fall through [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-fallthrough=-Wimplicit-fallthrough=]8;;[m[K]
+ 2520 |         [01;35m[Kstep_main = 19[m[K;startegy_emergency_test
+      |         [01;35m[K~~~~~~~~~~^~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2523:5:[m[K [01;36m[Knote: [m[Khere
+ 2523 |     [01;36m[Kcase[m[K 19:
+      |     [01;36m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

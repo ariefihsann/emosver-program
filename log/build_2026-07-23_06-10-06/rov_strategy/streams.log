@@ -1,0 +1,13 @@
+[0.023s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.109s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.157s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[3.818s] [ 66%] [32m[1mLinking CXX executable rov_strategy_node[0m
+[4.231s] /usr/bin/ld: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o: warning: relocation against `embedded_sub' in read-only section `.text'
+[4.260s] /usr/bin/ld: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o: in function `strategy_init()':
+[4.260s] strategy.cpp:(.text+0x395): undefined reference to `embedded_sub'
+[4.309s] /usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+[4.314s] collect2: error: ld returned 1 exit status
+[4.316s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:175: rov_strategy_node] Error 1
+[4.318s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[4.319s] gmake: *** [Makefile:146: all] Error 2
+[4.322s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

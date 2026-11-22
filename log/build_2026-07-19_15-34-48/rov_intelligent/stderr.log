@@ -1,0 +1,28 @@
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:814:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  814 |         rc.[01;31m[Kchannel[m[K[CH_FORWARD] = static_cast<uint16_t>(msg->cmd_forward);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:815:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  815 |         rc.[01;31m[Kchannel[m[K[CH_LATERAL] = static_cast<uint16_t>(msg->cmd_lateral);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:816:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  816 |         rc.[01;31m[Kchannel[m[K[CH_THROTTLE] = static_cast<uint16_t>(msg->cmd_throttle);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:817:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  817 |         rc.[01;31m[Kchannel[m[K[CH_ROLL] = static_cast<uint16_t>(msg->cmd_roll);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:818:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  818 |         rc.[01;31m[Kchannel[m[K[CH_PITCH] = static_cast<uint16_t>(msg->cmd_pitch);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:819:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing OverrideRCIn = struct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct mavros_msgs::msg::OverrideRCIn_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kchannel[m[K’; did you mean ‘[01m[Kchannels[m[K’?
+  819 |         rc.[01;31m[Kchannel[m[K[CH_YAW] = static_cast<uint16_t>(msg->cmd_yaw);
+      |            [01;31m[K^~~~~~~[m[K
+      |            [32m[Kchannels[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,11 @@
+[0.016s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.083s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.124s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[0.360s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:10:10:[m[K [01;31m[Kfatal error: [m[Kmavros_msgs/msg/gps_raw.hpp: No such file or directory
+[0.360s]    10 | #include [01;31m[K<mavros_msgs/msg/gps_raw.hpp>[m[K
+[0.360s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.361s] compilation terminated.
+[0.363s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[0.363s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[0.363s] gmake: *** [Makefile:146: all] Error 2
+[0.366s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

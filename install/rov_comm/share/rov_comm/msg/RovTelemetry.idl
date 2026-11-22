@@ -1,0 +1,75 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rov_comm/msg/RovTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module rov_comm {
+  module msg {
+    @verbatim (language="comment", text=
+      "RovTelemetry.msg" "\n"
+      "Data telemetri yang dikirim ROV → Basestation" "\n"
+      "Topic: /rov/telemetry{id}")
+    struct RovTelemetry {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Posisi X (meter, dari origin)")
+      float pos_x;
+
+      @verbatim (language="comment", text=
+        "Posisi Y (meter)")
+      float pos_y;
+
+      @verbatim (language="comment", text=
+        "Posisi Z / depth (meter, positif = ke bawah)")
+      float pos_z;
+
+      @verbatim (language="comment", text=
+        "Heading / yaw (derajat, 0-360)")
+      float heading;
+
+      @verbatim (language="comment", text=
+        "Kedalaman aktual dari sensor pressure (meter)")
+      float depth;
+
+      @verbatim (language="comment", text=
+        "Roll (derajat)")
+      float roll;
+
+      @verbatim (language="comment", text=
+        "Pitch (derajat)")
+      float pitch;
+
+      @verbatim (language="comment", text=
+        "Tegangan baterai (Volt)")
+      float battery_v;
+
+      @verbatim (language="comment", text=
+        "Persentase baterai (0.0 - 100.0)")
+      float battery_pct;
+
+      @verbatim (language="comment", text=
+        "State mesin misi ROV")
+      int32 mission_state;
+
+      @verbatim (language="comment", text=
+        "true = ROV dalam kondisi armed/aktif")
+      boolean arm_status;
+
+      float rs_pos_x;
+
+      float rs_pos_y;
+
+      float rs_pos_z;
+
+      float rs_roll;
+
+      float rs_pitch;
+
+      float rs_yaw;
+
+      boolean rs_valid;
+    };
+  };
+};

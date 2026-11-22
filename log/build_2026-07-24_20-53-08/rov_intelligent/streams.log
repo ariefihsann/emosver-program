@@ -1,0 +1,29 @@
+[0.020s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target rov_intelligent_node[0m
+[0.101s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[15.176s] [ 66%] [32m[1mLinking CXX executable rov_intelligent_node[0m
+[15.392s] [100%] Built target rov_intelligent_node
+[15.403s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[15.405s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_intelligent
+[15.413s] -- Install configuration: ""
+[15.413s] -- Installing: /home/emosver/emosver_rov/install/rov_intelligent/lib/rov_intelligent/rov_intelligent_node
+[15.415s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_intelligent/lib/rov_intelligent/rov_intelligent_node" to ""
+[15.415s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/include/rov_intelligent
+[15.415s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/include/rov_intelligent/rov_intelligent
+[15.415s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/package_run_dependencies/rov_intelligent
+[15.415s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/parent_prefix_path/rov_intelligent
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/ament_prefix_path.sh
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/ament_prefix_path.dsv
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/path.sh
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/path.dsv
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.bash
+[15.416s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.sh
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.zsh
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.dsv
+[15.417s] -- Installing: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.dsv
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/packages/rov_intelligent
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/rov_intelligentConfig.cmake
+[15.417s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/rov_intelligentConfig-version.cmake
+[15.418s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.xml
+[15.419s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_intelligent

@@ -1,0 +1,15 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:110:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  110 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+      |               [01;35m[K~~~~~~^~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid rov_target_depth(float, int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:123:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_rc_channels[m[K’ was not declared in this scope
+  123 |     [01;31m[Kset_rc_channels[m[K(
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid set_rc_channels(uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:278:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krc_override_pub[m[K’ was not declared in this scope
+  278 |     [01;31m[Krc_override_pub[m[K->publish(rc);
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

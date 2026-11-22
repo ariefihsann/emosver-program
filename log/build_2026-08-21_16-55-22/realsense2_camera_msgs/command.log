@@ -1,0 +1,1 @@
+Invoking command in '/home/guntur/emosver_rov/build/realsense2_camera_msgs': /usr/local/bin/cmake --build /home/guntur/emosver_rov/build/realsense2_camera_msgs -- -j4 -l4

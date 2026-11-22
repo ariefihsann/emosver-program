@@ -1,0 +1,530 @@
+[0.000000] (-) TimerEvent: {}
+[0.000197] (rov_comm) JobQueued: {'identifier': 'rov_comm', 'dependencies': OrderedDict()}
+[0.000379] (rov_embedded) JobQueued: {'identifier': 'rov_embedded', 'dependencies': OrderedDict()}
+[0.000757] (rov_strategy) JobQueued: {'identifier': 'rov_strategy', 'dependencies': OrderedDict()}
+[0.000895] (rov_intelligent) JobQueued: {'identifier': 'rov_intelligent', 'dependencies': OrderedDict([('rov_comm', '/home/emosver/emosver_rov/install/rov_comm')])}
+[0.000948] (rov_vision) JobQueued: {'identifier': 'rov_vision', 'dependencies': OrderedDict([('rov_comm', '/home/emosver/emosver_rov/install/rov_comm')])}
+[0.000972] (rov_comm) JobStarted: {'identifier': 'rov_comm'}
+[0.007307] (rov_embedded) JobStarted: {'identifier': 'rov_embedded'}
+[0.011850] (rov_strategy) JobStarted: {'identifier': 'rov_strategy'}
+[0.017930] (rov_comm) JobProgress: {'identifier': 'rov_comm', 'progress': 'cmake'}
+[0.018556] (rov_comm) JobProgress: {'identifier': 'rov_comm', 'progress': 'build'}
+[0.019255] (rov_comm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_comm', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_comm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_comm'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.021881] (rov_embedded) JobProgress: {'identifier': 'rov_embedded', 'progress': 'cmake'}
+[0.022482] (rov_embedded) JobProgress: {'identifier': 'rov_embedded', 'progress': 'build'}
+[0.022736] (rov_embedded) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_embedded', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_embedded', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_embedded'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.027246] (rov_strategy) JobProgress: {'identifier': 'rov_strategy', 'progress': 'cmake'}
+[0.027329] (rov_strategy) JobProgress: {'identifier': 'rov_strategy', 'progress': 'build'}
+[0.027362] (rov_strategy) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_strategy', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_strategy', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_strategy'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.099836] (rov_comm) StdoutLine: {'line': b'[  1%] Built target rov_comm__cpp\n'}
+[0.100094] (-) TimerEvent: {}
+[0.108838] (rov_comm) StdoutLine: {'line': b'[  5%] Built target rov_comm__rs\n'}
+[0.115412] (rov_comm) StdoutLine: {'line': b'[ 14%] Built target rov_comm__rosidl_generator_c\n'}
+[0.115683] (rov_comm) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_rov_comm\n'}
+[0.120906] (rov_embedded) StdoutLine: {'line': b'[100%] Built target rov_embedded_node\n'}
+[0.125748] (rov_strategy) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o\x1b[0m\n'}
+[0.135352] (rov_comm) StdoutLine: {'line': b'[ 25%] Built target rov_comm__rosidl_typesupport_fastrtps_cpp\n'}
+[0.146197] (rov_comm) StdoutLine: {'line': b'[ 35%] Built target rov_comm__rosidl_typesupport_cpp\n'}
+[0.147863] (rov_embedded) CommandEnded: {'returncode': 0}
+[0.148495] (rov_embedded) JobProgress: {'identifier': 'rov_embedded', 'progress': 'install'}
+[0.148585] (rov_comm) StdoutLine: {'line': b'[ 46%] Built target rov_comm__rosidl_typesupport_introspection_cpp\n'}
+[0.161561] (rov_embedded) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/emosver/emosver_rov/build/rov_embedded'], 'cwd': '/home/emosver/emosver_rov/build/rov_embedded', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_embedded'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.162442] (rov_comm) StdoutLine: {'line': b'[ 57%] Built target rov_comm__rosidl_typesupport_fastrtps_c\n'}
+[0.168314] (rov_embedded) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.168610] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/lib/rov_embedded/rov_embedded_node\n'}
+[0.168754] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/package_run_dependencies/rov_embedded\n'}
+[0.168915] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/parent_prefix_path/rov_embedded\n'}
+[0.169040] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/ament_prefix_path.sh\n'}
+[0.169145] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/ament_prefix_path.dsv\n'}
+[0.169286] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/path.sh\n'}
+[0.169380] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/environment/path.dsv\n'}
+[0.169605] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.bash\n'}
+[0.170517] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.sh\n'}
+[0.170693] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.zsh\n'}
+[0.170778] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/local_setup.dsv\n'}
+[0.170849] (rov_embedded) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.dsv\n'}
+[0.170918] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/ament_index/resource_index/packages/rov_embedded\n'}
+[0.170988] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/cmake/rov_embeddedConfig.cmake\n'}
+[0.171056] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/cmake/rov_embeddedConfig-version.cmake\n'}
+[0.171123] (rov_embedded) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.xml\n'}
+[0.174504] (rov_embedded) CommandEnded: {'returncode': 0}
+[0.185604] (rov_comm) StdoutLine: {'line': b'[ 67%] Built target rov_comm__rosidl_typesupport_c\n'}
+[0.190511] (rov_comm) StdoutLine: {'line': b'[ 78%] Built target rov_comm__rosidl_typesupport_introspection_c\n'}
+[0.200188] (-) TimerEvent: {}
+[0.201212] (rov_embedded) JobEnded: {'identifier': 'rov_embedded', 'rc': 0}
+[0.212885] (rov_comm) StdoutLine: {'line': b'[ 78%] Built target rov_comm\n'}
+[0.235755] (rov_comm) StdoutLine: {'line': b'[ 80%] Built target rov_comm__py\n'}
+[0.261029] (rov_comm) StdoutLine: {'line': b'[ 89%] Built target rov_comm__rosidl_generator_py\n'}
+[0.284694] (rov_comm) StdoutLine: {'line': b'[ 92%] Built target rov_comm__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.297478] (rov_comm) StdoutLine: {'line': b'[ 98%] Built target rov_comm__rosidl_typesupport_c__pyext\n'}
+[0.298068] (rov_comm) StdoutLine: {'line': b'[100%] Built target rov_comm__rosidl_typesupport_introspection_c__pyext\n'}
+[0.300279] (-) TimerEvent: {}
+[0.400568] (-) TimerEvent: {}
+[0.415848] (rov_comm) StdoutLine: {'line': b'running egg_info\n'}
+[0.416838] (rov_comm) StdoutLine: {'line': b'writing rov_comm.egg-info/PKG-INFO\n'}
+[0.417079] (rov_comm) StdoutLine: {'line': b'writing dependency_links to rov_comm.egg-info/dependency_links.txt\n'}
+[0.417342] (rov_comm) StdoutLine: {'line': b'writing top-level names to rov_comm.egg-info/top_level.txt\n'}
+[0.419910] (rov_comm) StdoutLine: {'line': b"reading manifest file 'rov_comm.egg-info/SOURCES.txt'\n"}
+[0.420774] (rov_comm) StdoutLine: {'line': b"writing manifest file 'rov_comm.egg-info/SOURCES.txt'\n"}
+[0.453102] (rov_comm) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_rov_comm_egg\n'}
+[0.464561] (rov_comm) CommandEnded: {'returncode': 0}
+[0.465313] (rov_comm) JobProgress: {'identifier': 'rov_comm', 'progress': 'install'}
+[0.465795] (rov_comm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/emosver/emosver_rov/build/rov_comm'], 'cwd': '/home/emosver/emosver_rov/build/rov_comm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_comm'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.474659] (rov_comm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.475338] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/rosidl_interfaces/rov_comm\n'}
+[0.475536] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.475669] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.475798] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.475886] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/embedded_data.h\n'}
+[0.475965] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/vision_data.h\n'}
+[0.476042] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rov_telemetry.h\n'}
+[0.476116] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/base_command.h\n'}
+[0.476192] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.476268] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__struct.h\n'}
+[0.476502] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.h\n'}
+[0.476808] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.h\n'}
+[0.477040] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__functions.h\n'}
+[0.477209] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__functions.h\n'}
+[0.477401] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__functions.c\n'}
+[0.477562] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__struct.h\n'}
+[0.477699] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__functions.c\n'}
+[0.477797] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__functions.h\n'}
+[0.477890] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.h\n'}
+[0.477973] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__functions.c\n'}
+[0.478145] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__functions.h\n'}
+[0.478239] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__struct.h\n'}
+[0.478346] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__struct.h\n'}
+[0.478467] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__functions.c\n'}
+[0.478632] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.h\n'}
+[0.478895] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/library_path.sh\n'}
+[0.479027] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/library_path.dsv\n'}
+[0.479101] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_c.so\n'}
+[0.479172] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.479258] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.479381] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.479610] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.479724] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_fastrtps_c.h\n'}
+[0.479858] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_fastrtps_c.h\n'}
+[0.479982] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.480239] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_fastrtps_c.h\n'}
+[0.480425] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_c.so\n'}
+[0.480657] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.480799] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.480905] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/vision_data.hpp\n'}
+[0.481007] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/base_command.hpp\n'}
+[0.481108] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.481217] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/embedded_data.hpp\n'}
+[0.481415] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.481602] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__traits.hpp\n'}
+[0.481782] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__builder.hpp\n'}
+[0.481953] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__struct.hpp\n'}
+[0.482128] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__struct.hpp\n'}
+[0.482310] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__builder.hpp\n'}
+[0.482511] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.hpp\n'}
+[0.482685] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.hpp\n'}
+[0.482878] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__builder.hpp\n'}
+[0.483048] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__traits.hpp\n'}
+[0.483215] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__struct.hpp\n'}
+[0.483387] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.hpp\n'}
+[0.483565] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.hpp\n'}
+[0.483731] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__traits.hpp\n'}
+[0.483901] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__struct.hpp\n'}
+[0.484069] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__traits.hpp\n'}
+[0.484237] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__builder.hpp\n'}
+[0.484426] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rov_telemetry.hpp\n'}
+[0.484614] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.484780] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.484950] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.485117] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.485242] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.485313] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/dds_fastrtps\n'}
+[0.485395] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.485464] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.485532] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.485601] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.485669] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.485736] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.485803] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.485869] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_introspection_c.h\n'}
+[0.485936] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_introspection_c.h\n'}
+[0.486006] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_introspection_c.h\n'}
+[0.486075] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.c\n'}
+[0.486145] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_introspection_c.h\n'}
+[0.486213] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.c\n'}
+[0.486280] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.c\n'}
+[0.486366] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.c\n'}
+[0.486445] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.486513] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_c.so\n'}
+[0.486584] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_c.so\n'}
+[0.486652] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.486717] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg\n'}
+[0.486783] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail\n'}
+[0.486849] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.cpp\n'}
+[0.486915] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.cpp\n'}
+[0.486984] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.487053] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.487121] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.cpp\n'}
+[0.487188] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.cpp\n'}
+[0.487255] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.488167] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.488372] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_cpp.so\n'}
+[0.488557] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_cpp.so\n'}
+[0.488727] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/pythonpath.sh\n'}
+[0.488898] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/pythonpath.dsv\n'}
+[0.489072] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info\n'}
+[0.489257] (rov_comm) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.489457] (rov_comm) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.489636] (rov_comm) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.489809] (rov_comm) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.489980] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm\n'}
+[0.490152] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.490349] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.490541] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/__init__.py\n'}
+[0.490712] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.490877] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.491044] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.491220] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_c.c\n'}
+[0.491398] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg\n'}
+[0.491576] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_embedded_data_s.c\n'}
+[0.491748] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_rov_telemetry.py\n'}
+[0.491916] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/__init__.py\n'}
+[0.492083] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_base_command.py\n'}
+[0.492253] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_base_command_s.c\n'}
+[0.492433] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_rov_telemetry_s.c\n'}
+[0.492604] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_embedded_data.py\n'}
+[0.492768] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_vision_data_s.c\n'}
+[0.492936] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_vision_data.py\n'}
+[0.493113] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/librov_comm__rosidl_generator_py.so\n'}
+[0.500705] (-) TimerEvent: {}
+[0.514360] (rov_comm) StdoutLine: {'line': b"Listing '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm'...\n"}
+[0.514762] (rov_comm) StdoutLine: {'line': b"Listing '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg'...\n"}
+[0.519763] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.520129] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.520330] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.520645] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_py.so\n'}
+[0.521119] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/rust_packages/rov_comm\n'}
+[0.521247] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust\n'}
+[0.521342] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/Cargo.toml\n'}
+[0.521430] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src\n'}
+[0.521505] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/lib.rs\n'}
+[0.521580] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg.rs\n'}
+[0.521656] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg\n'}
+[0.521728] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg/rmw.rs\n'}
+[0.521802] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/build.rs\n'}
+[0.521876] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/RovTelemetry.idl\n'}
+[0.521944] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/BaseCommand.idl\n'}
+[0.522109] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/EmbeddedData.idl\n'}
+[0.522219] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/VisionData.idl\n'}
+[0.522303] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/RovTelemetry.msg\n'}
+[0.522397] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/BaseCommand.msg\n'}
+[0.522475] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/EmbeddedData.msg\n'}
+[0.522559] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/VisionData.msg\n'}
+[0.522634] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm\n'}
+[0.522705] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm\n'}
+[0.522776] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch\n'}
+[0.522847] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch/pix_comm.py\n'}
+[0.522917] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch/rov_comm_tmux.py\n'}
+[0.522987] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch/rov_comm.py\n'}
+[0.523057] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/package_run_dependencies/rov_comm\n'}
+[0.523126] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/parent_prefix_path/rov_comm\n'}
+[0.523195] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/ament_prefix_path.sh\n'}
+[0.523264] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/ament_prefix_path.dsv\n'}
+[0.523366] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/path.sh\n'}
+[0.523452] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/path.dsv\n'}
+[0.523522] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.bash\n'}
+[0.523592] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.sh\n'}
+[0.523660] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.zsh\n'}
+[0.523728] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.dsv\n'}
+[0.523796] (rov_comm) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.dsv\n'}
+[0.524975] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/packages/rov_comm\n'}
+[0.525121] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cExport.cmake\n'}
+[0.525195] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.525287] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.525373] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.525445] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cppExport.cmake\n'}
+[0.525515] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.525584] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.525657] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.525729] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.525800] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cExport.cmake\n'}
+[0.526290] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.526729] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.527463] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.527585] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cppExport.cmake\n'}
+[0.527731] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.528037] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_pyExport.cmake\n'}
+[0.528120] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.528222] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake-extras.cmake\n'}
+[0.528297] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.528556] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.531603] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.531745] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.531831] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.532054] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.532147] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[0.532223] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_commConfig.cmake\n'}
+[0.532298] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_commConfig-version.cmake\n'}
+[0.532393] (rov_comm) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.xml\n'}
+[0.532962] (rov_comm) CommandEnded: {'returncode': 0}
+[0.548819] (rov_comm) JobEnded: {'identifier': 'rov_comm', 'rc': 0}
+[0.550022] (rov_intelligent) JobStarted: {'identifier': 'rov_intelligent'}
+[0.554460] (rov_vision) JobStarted: {'identifier': 'rov_vision'}
+[0.561386] (rov_intelligent) JobProgress: {'identifier': 'rov_intelligent', 'progress': 'cmake'}
+[0.561902] (rov_intelligent) JobProgress: {'identifier': 'rov_intelligent', 'progress': 'build'}
+[0.562189] (rov_intelligent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_intelligent', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_intelligent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_intelligent'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.568102] (rov_vision) JobProgress: {'identifier': 'rov_vision', 'progress': 'cmake'}
+[0.568535] (rov_vision) JobProgress: {'identifier': 'rov_vision', 'progress': 'build'}
+[0.568820] (rov_vision) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_vision', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_vision'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.601072] (-) TimerEvent: {}
+[0.624729] (rov_intelligent) StdoutLine: {'line': b'[100%] Built target rov_intelligent_node\n'}
+[0.625015] (rov_vision) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mAutomatic MOC for target rov_vision_node\x1b[0m\n'}
+[0.639336] (rov_intelligent) CommandEnded: {'returncode': 0}
+[0.639776] (rov_intelligent) JobProgress: {'identifier': 'rov_intelligent', 'progress': 'install'}
+[0.639817] (rov_intelligent) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/emosver/emosver_rov/build/rov_intelligent'], 'cwd': '/home/emosver/emosver_rov/build/rov_intelligent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_intelligent'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.647513] (rov_vision) StdoutLine: {'line': b'[ 20%] Built target rov_vision_node_autogen\n'}
+[0.647748] (rov_intelligent) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.647853] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/lib/rov_intelligent/rov_intelligent_node\n'}
+[0.648037] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/include/rov_intelligent\n'}
+[0.648173] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/include/rov_intelligent/rov_intelligent\n'}
+[0.648304] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/package_run_dependencies/rov_intelligent\n'}
+[0.648406] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/parent_prefix_path/rov_intelligent\n'}
+[0.648506] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/ament_prefix_path.sh\n'}
+[0.648684] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/ament_prefix_path.dsv\n'}
+[0.648765] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/path.sh\n'}
+[0.648863] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/environment/path.dsv\n'}
+[0.648936] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.bash\n'}
+[0.649006] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.sh\n'}
+[0.649075] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.zsh\n'}
+[0.649146] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/local_setup.dsv\n'}
+[0.649219] (rov_intelligent) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.dsv\n'}
+[0.649289] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/ament_index/resource_index/packages/rov_intelligent\n'}
+[0.649380] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.649464] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/rov_intelligentConfig.cmake\n'}
+[0.649537] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/cmake/rov_intelligentConfig-version.cmake\n'}
+[0.649615] (rov_intelligent) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.xml\n'}
+[0.652359] (rov_intelligent) CommandEnded: {'returncode': 0}
+[0.667037] (rov_intelligent) JobEnded: {'identifier': 'rov_intelligent', 'rc': 0}
+[0.680696] (rov_vision) StdoutLine: {'line': b'[100%] Built target rov_vision_node\n'}
+[0.693795] (rov_vision) CommandEnded: {'returncode': 0}
+[0.694557] (rov_vision) JobProgress: {'identifier': 'rov_vision', 'progress': 'install'}
+[0.694803] (rov_vision) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/emosver/emosver_rov/build/rov_vision'], 'cwd': '/home/emosver/emosver_rov/build/rov_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_vision'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.701169] (-) TimerEvent: {}
+[0.703703] (rov_vision) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.704284] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/lib/rov_vision/rov_vision_node\n'}
+[0.704699] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/include/rov_vision\n'}
+[0.704788] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/include/rov_vision/rov_vision\n'}
+[0.704863] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/launch\n'}
+[0.705299] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/launch/vision.launch.py\n'}
+[0.705493] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/package_run_dependencies/rov_vision\n'}
+[0.705675] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/parent_prefix_path/rov_vision\n'}
+[0.705846] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.sh\n'}
+[0.706019] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.dsv\n'}
+[0.706227] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.sh\n'}
+[0.706536] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.dsv\n'}
+[0.706767] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.bash\n'}
+[0.707597] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.sh\n'}
+[0.710456] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.zsh\n'}
+[0.710567] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.dsv\n'}
+[0.710652] (rov_vision) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.dsv\n'}
+[0.710731] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/packages/rov_vision\n'}
+[0.710819] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig.cmake\n'}
+[0.710899] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig-version.cmake\n'}
+[0.710973] (rov_vision) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.xml\n'}
+[0.711047] (rov_vision) CommandEnded: {'returncode': 0}
+[0.723106] (rov_vision) JobEnded: {'identifier': 'rov_vision', 'rc': 0}
+[0.801339] (-) TimerEvent: {}
+[0.901676] (-) TimerEvent: {}
+[1.001999] (-) TimerEvent: {}
+[1.102384] (-) TimerEvent: {}
+[1.202749] (-) TimerEvent: {}
+[1.303077] (-) TimerEvent: {}
+[1.403438] (-) TimerEvent: {}
+[1.503768] (-) TimerEvent: {}
+[1.604084] (-) TimerEvent: {}
+[1.704415] (-) TimerEvent: {}
+[1.804745] (-) TimerEvent: {}
+[1.905096] (-) TimerEvent: {}
+[2.005458] (-) TimerEvent: {}
+[2.105817] (-) TimerEvent: {}
+[2.206170] (-) TimerEvent: {}
+[2.306550] (-) TimerEvent: {}
+[2.406901] (-) TimerEvent: {}
+[2.507256] (-) TimerEvent: {}
+[2.607630] (-) TimerEvent: {}
+[2.707987] (-) TimerEvent: {}
+[2.808362] (-) TimerEvent: {}
+[2.908692] (-) TimerEvent: {}
+[3.009046] (-) TimerEvent: {}
+[3.109408] (-) TimerEvent: {}
+[3.209742] (-) TimerEvent: {}
+[3.310095] (-) TimerEvent: {}
+[3.410456] (-) TimerEvent: {}
+[3.510787] (-) TimerEvent: {}
+[3.611141] (-) TimerEvent: {}
+[3.711504] (-) TimerEvent: {}
+[3.811862] (-) TimerEvent: {}
+[3.912217] (-) TimerEvent: {}
+[4.012549] (-) TimerEvent: {}
+[4.112909] (-) TimerEvent: {}
+[4.213271] (-) TimerEvent: {}
+[4.313615] (-) TimerEvent: {}
+[4.413974] (-) TimerEvent: {}
+[4.514346] (-) TimerEvent: {}
+[4.614712] (-) TimerEvent: {}
+[4.715043] (-) TimerEvent: {}
+[4.815399] (-) TimerEvent: {}
+[4.915757] (-) TimerEvent: {}
+[5.016118] (-) TimerEvent: {}
+[5.116423] (-) TimerEvent: {}
+[5.216785] (-) TimerEvent: {}
+[5.317139] (-) TimerEvent: {}
+[5.417502] (-) TimerEvent: {}
+[5.517830] (-) TimerEvent: {}
+[5.618186] (-) TimerEvent: {}
+[5.718548] (-) TimerEvent: {}
+[5.818912] (-) TimerEvent: {}
+[5.919277] (-) TimerEvent: {}
+[6.019649] (-) TimerEvent: {}
+[6.120007] (-) TimerEvent: {}
+[6.220377] (-) TimerEvent: {}
+[6.320710] (-) TimerEvent: {}
+[6.421068] (-) TimerEvent: {}
+[6.521419] (-) TimerEvent: {}
+[6.621776] (-) TimerEvent: {}
+[6.722129] (-) TimerEvent: {}
+[6.822482] (-) TimerEvent: {}
+[6.922846] (-) TimerEvent: {}
+[7.023205] (-) TimerEvent: {}
+[7.123583] (-) TimerEvent: {}
+[7.223946] (-) TimerEvent: {}
+[7.324314] (-) TimerEvent: {}
+[7.424707] (-) TimerEvent: {}
+[7.525076] (-) TimerEvent: {}
+[7.625438] (-) TimerEvent: {}
+[7.725764] (-) TimerEvent: {}
+[7.826128] (-) TimerEvent: {}
+[7.926492] (-) TimerEvent: {}
+[8.026854] (-) TimerEvent: {}
+[8.127204] (-) TimerEvent: {}
+[8.227591] (-) TimerEvent: {}
+[8.327948] (-) TimerEvent: {}
+[8.428305] (-) TimerEvent: {}
+[8.528650] (-) TimerEvent: {}
+[8.629022] (-) TimerEvent: {}
+[8.729388] (-) TimerEvent: {}
+[8.829717] (-) TimerEvent: {}
+[8.930080] (-) TimerEvent: {}
+[9.030460] (-) TimerEvent: {}
+[9.130858] (-) TimerEvent: {}
+[9.231238] (-) TimerEvent: {}
+[9.331612] (-) TimerEvent: {}
+[9.431947] (-) TimerEvent: {}
+[9.532296] (-) TimerEvent: {}
+[9.632656] (-) TimerEvent: {}
+[9.733000] (-) TimerEvent: {}
+[9.833362] (-) TimerEvent: {}
+[9.933679] (-) TimerEvent: {}
+[10.034024] (-) TimerEvent: {}
+[10.134389] (-) TimerEvent: {}
+[10.234733] (-) TimerEvent: {}
+[10.335041] (-) TimerEvent: {}
+[10.435384] (-) TimerEvent: {}
+[10.535705] (-) TimerEvent: {}
+[10.636057] (-) TimerEvent: {}
+[10.736407] (-) TimerEvent: {}
+[10.836738] (-) TimerEvent: {}
+[10.937094] (-) TimerEvent: {}
+[11.037438] (-) TimerEvent: {}
+[11.137797] (-) TimerEvent: {}
+[11.238147] (-) TimerEvent: {}
+[11.338506] (-) TimerEvent: {}
+[11.438852] (-) TimerEvent: {}
+[11.539200] (-) TimerEvent: {}
+[11.639530] (-) TimerEvent: {}
+[11.739880] (-) TimerEvent: {}
+[11.840235] (-) TimerEvent: {}
+[11.940558] (-) TimerEvent: {}
+[12.040891] (-) TimerEvent: {}
+[12.141203] (-) TimerEvent: {}
+[12.241524] (-) TimerEvent: {}
+[12.341876] (-) TimerEvent: {}
+[12.442225] (-) TimerEvent: {}
+[12.542600] (-) TimerEvent: {}
+[12.642938] (-) TimerEvent: {}
+[12.743311] (-) TimerEvent: {}
+[12.843657] (-) TimerEvent: {}
+[12.943981] (-) TimerEvent: {}
+[13.044307] (-) TimerEvent: {}
+[13.144635] (-) TimerEvent: {}
+[13.244953] (-) TimerEvent: {}
+[13.345274] (-) TimerEvent: {}
+[13.445643] (-) TimerEvent: {}
+[13.545963] (-) TimerEvent: {}
+[13.646315] (-) TimerEvent: {}
+[13.746658] (-) TimerEvent: {}
+[13.846991] (-) TimerEvent: {}
+[13.947368] (-) TimerEvent: {}
+[14.047723] (-) TimerEvent: {}
+[14.148050] (-) TimerEvent: {}
+[14.248383] (-) TimerEvent: {}
+[14.348735] (-) TimerEvent: {}
+[14.449077] (-) TimerEvent: {}
+[14.549429] (-) TimerEvent: {}
+[14.649753] (-) TimerEvent: {}
+[14.750112] (-) TimerEvent: {}
+[14.850454] (-) TimerEvent: {}
+[14.950806] (-) TimerEvent: {}
+[15.051165] (-) TimerEvent: {}
+[15.151508] (-) TimerEvent: {}
+[15.252046] (-) TimerEvent: {}
+[15.352752] (-) TimerEvent: {}
+[15.453115] (-) TimerEvent: {}
+[15.553488] (-) TimerEvent: {}
+[15.653812] (-) TimerEvent: {}
+[15.754176] (-) TimerEvent: {}
+[15.854534] (-) TimerEvent: {}
+[15.954898] (-) TimerEvent: {}
+[16.055272] (-) TimerEvent: {}
+[16.155678] (-) TimerEvent: {}
+[16.256051] (-) TimerEvent: {}
+[16.356421] (-) TimerEvent: {}
+[16.456755] (-) TimerEvent: {}
+[16.557132] (-) TimerEvent: {}
+[16.609968] (rov_strategy) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable rov_strategy_node\x1b[0m\n'}
+[16.657277] (-) TimerEvent: {}
+[16.757667] (-) TimerEvent: {}
+[16.858076] (-) TimerEvent: {}
+[16.958473] (-) TimerEvent: {}
+[17.058879] (-) TimerEvent: {}
+[17.159275] (-) TimerEvent: {}
+[17.259704] (-) TimerEvent: {}
+[17.360080] (-) TimerEvent: {}
+[17.460474] (-) TimerEvent: {}
+[17.560837] (-) TimerEvent: {}
+[17.661213] (-) TimerEvent: {}
+[17.711500] (rov_strategy) StdoutLine: {'line': b'[100%] Built target rov_strategy_node\n'}
+[17.721127] (rov_strategy) CommandEnded: {'returncode': 0}
+[17.721787] (rov_strategy) JobProgress: {'identifier': 'rov_strategy', 'progress': 'install'}
+[17.721997] (rov_strategy) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/emosver/emosver_rov/build/rov_strategy'], 'cwd': '/home/emosver/emosver_rov/build/rov_strategy', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '192.168.1.113 50822 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_strategy'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '192.168.1.113 50822 192.168.1.110 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[17.731847] (rov_strategy) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.732145] (rov_strategy) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_strategy/lib/rov_strategy/rov_strategy_node\n'}
+[17.744364] (rov_strategy) StdoutLine: {'line': b'-- Set runtime path of "/home/emosver/emosver_rov/install/rov_strategy/lib/rov_strategy/rov_strategy_node" to ""\n'}
+[17.744756] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/package_run_dependencies/rov_strategy\n'}
+[17.744901] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/parent_prefix_path/rov_strategy\n'}
+[17.745017] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.sh\n'}
+[17.745128] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.dsv\n'}
+[17.745238] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.sh\n'}
+[17.745357] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.dsv\n'}
+[17.745472] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.bash\n'}
+[17.745590] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.sh\n'}
+[17.745693] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.zsh\n'}
+[17.745858] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.dsv\n'}
+[17.746029] (rov_strategy) StdoutLine: {'line': b'-- Installing: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.dsv\n'}
+[17.746136] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/packages/rov_strategy\n'}
+[17.746239] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig.cmake\n'}
+[17.746352] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig-version.cmake\n'}
+[17.746460] (rov_strategy) StdoutLine: {'line': b'-- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.xml\n'}
+[17.747385] (rov_strategy) CommandEnded: {'returncode': 0}
+[17.760844] (rov_strategy) JobEnded: {'identifier': 'rov_strategy', 'rc': 0}
+[17.761643] (-) TimerEvent: {}
+[17.761767] (-) EventReactorShutdown: {}

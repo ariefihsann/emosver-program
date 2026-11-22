@@ -1,0 +1,35 @@
+[0.022s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.077s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.117s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[0.119s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[4.515s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[4.517s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:110:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.517s]   110 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+[4.517s]       |               [01;35m[K~~~~~~^~~[m[K
+[4.517s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid rov_target_depth(float, int)[m[K’:
+[4.518s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:122:47:[m[K [01;35m[Kwarning: [m[Kparameter ‘[01m[Kstep[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-parameter-Wunused-but-set-parameter]8;;[m[K]
+[4.518s]   122 | void rov_target_depth(float target_depth, [01;35m[Kint step[m[K){
+[4.518s]       |                                           [01;35m[K~~~~^~~~[m[K
+[17.688s] [100%] [32m[1mLinking CXX executable rov_strategy_node[0m
+[18.712s] [100%] Built target rov_strategy_node
+[18.725s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[18.727s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_strategy
+[18.734s] -- Install configuration: ""
+[18.734s] -- Installing: /home/emosver/emosver_rov/install/rov_strategy/lib/rov_strategy/rov_strategy_node
+[18.753s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_strategy/lib/rov_strategy/rov_strategy_node" to ""
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/package_run_dependencies/rov_strategy
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/parent_prefix_path/rov_strategy
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.sh
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.dsv
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.sh
+[18.754s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.dsv
+[18.755s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.bash
+[18.755s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.sh
+[18.755s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.zsh
+[18.755s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.dsv
+[18.755s] -- Installing: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.dsv
+[18.756s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/packages/rov_strategy
+[18.756s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig.cmake
+[18.757s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig-version.cmake
+[18.757s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.xml
+[18.758s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_strategy

@@ -1,0 +1,8 @@
+msg/BaseCommand.idl
+msg/BaseCommand.msg
+msg/EmbeddedData.idl
+msg/EmbeddedData.msg
+msg/RovTelemetry.idl
+msg/RovTelemetry.msg
+msg/VisionData.idl
+msg/VisionData.msg

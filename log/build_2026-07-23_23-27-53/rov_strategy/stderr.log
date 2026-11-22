@@ -1,0 +1,22 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:41:12:[m[K [01;31m[Kerror: [m[K‘[01m[Krlcpp[m[K’ does not name a type
+   41 |     static [01;31m[Krlcpp[m[K::Time start;
+      |            [01;31m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:46:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart[m[K’ was not declared in this scope
+   46 |         [01;31m[Kstart[m[K = this->get_clock()->now();
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:46:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   46 |         start = [01;31m[Kthis[m[K->get_clock()->now();
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:48:10:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   48 |     if((([01;31m[Kthis[m[K->get_clock()->now()) - start).seconds() >=  3.0) step_main = step;
+      |          [01;31m[K^~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:48:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart[m[K’ was not declared in this scope
+   48 |     if(((this->get_clock()->now()) - [01;31m[Kstart[m[K).seconds() >=  3.0) step_main = step;
+      |                                      [01;31m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:40:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   40 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+      |               [01;35m[K~~~~~~^~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

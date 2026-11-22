@@ -1,0 +1,17 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:33:97:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   33 | eg1[34m[K([m[Kaccurate_lat, accurate_lon, -7.276504482115449, 112.79428962681317[01;31m[K;[m[K
+      |    [34m[K~[m[K                                                                  [01;31m[K^[m[K
+      |                                                                       [32m[K)[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:34:98:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   34 | set[34m[K([m[Kaccurate_lat, accurate_lon, -7.276504482115449, 112.79428962681317[01;31m[K;[m[K
+      |    [34m[K~[m[K                                                                  [01;31m[K^[m[K
+      |                                                                       [32m[K)[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:[m[K At global scope:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:54:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   54 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+      |               [01;35m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:76: CMakeFiles/rov_strategy_node.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

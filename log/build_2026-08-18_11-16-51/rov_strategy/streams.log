@@ -1,0 +1,9 @@
+[0.037s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.160s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.263s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.991s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:77:22:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K,[m[K’ token
+[3.991s]    77 | double target1_lat = [01;31m[K,[m[K target1_lon, target1_lat_offset, target1_lon_offset, target2_lat, target2_lon;
+[3.992s]       |                      [01;31m[K^[m[K
+[13.244s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[13.244s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[13.244s] gmake: *** [Makefile:146: all] Error 2

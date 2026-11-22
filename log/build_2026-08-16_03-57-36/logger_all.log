@@ -1,0 +1,623 @@
+[0.099s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.099s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x733ccba239a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x733ccbb5cfd0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x733ccbb5cfd0>>)
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.247s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/emosver/emosver_rov'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'colcon_pkg'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['colcon_meta']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'colcon_meta'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['ros']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'ros'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['cmake', 'python']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'cmake'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'python'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extensions ['python_setup_py']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros) by extension 'python_setup_py'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extension 'ignore'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extension 'ignore_ament_install'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extensions ['colcon_pkg']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extension 'colcon_pkg'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extensions ['colcon_meta']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extension 'colcon_meta'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extensions ['ros']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera) by extension 'ros'
+[0.265s] DEBUG:colcon.colcon_core.package_identification:Package 'realsense-ros/realsense2_camera' with type 'ros.ament_cmake' and name 'realsense2_camera'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extension 'ignore'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extension 'ignore_ament_install'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extensions ['colcon_pkg']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extension 'colcon_pkg'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extensions ['colcon_meta']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extension 'colcon_meta'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extensions ['ros']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_camera_msgs) by extension 'ros'
+[0.266s] DEBUG:colcon.colcon_core.package_identification:Package 'realsense-ros/realsense2_camera_msgs' with type 'ros.ament_cmake' and name 'realsense2_camera_msgs'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extensions ['ignore', 'ignore_ament_install']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extension 'ignore'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extension 'ignore_ament_install'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extensions ['colcon_pkg']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extension 'colcon_pkg'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extensions ['colcon_meta']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extension 'colcon_meta'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extensions ['ros']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/realsense2_description) by extension 'ros'
+[0.268s] DEBUG:colcon.colcon_core.package_identification:Package 'realsense-ros/realsense2_description' with type 'ros.ament_cmake' and name 'realsense2_description'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'ignore'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'ignore_ament_install'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['colcon_pkg']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'colcon_pkg'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['colcon_meta']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'colcon_meta'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['ros']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'ros'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['cmake', 'python']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'cmake'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'python'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extensions ['python_setup_py']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(realsense-ros/scripts) by extension 'python_setup_py'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extension 'ignore'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extension 'ignore_ament_install'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extensions ['colcon_pkg']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extension 'colcon_pkg'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extensions ['colcon_meta']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(rov_comm) by extension 'ros'
+[0.269s] DEBUG:colcon.colcon_core.package_identification:Package 'rov_comm' with type 'ros.ament_cmake' and name 'rov_comm'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extensions ['ignore', 'ignore_ament_install']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extension 'ignore'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extension 'ignore_ament_install'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extensions ['colcon_pkg']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extension 'colcon_pkg'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extensions ['colcon_meta']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extension 'colcon_meta'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extensions ['ros']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(rov_embedded) by extension 'ros'
+[0.271s] DEBUG:colcon.colcon_core.package_identification:Package 'rov_embedded' with type 'ros.ament_cmake' and name 'rov_embedded'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extensions ['colcon_meta']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extensions ['ros']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(rov_intelligent) by extension 'ros'
+[0.272s] DEBUG:colcon.colcon_core.package_identification:Package 'rov_intelligent' with type 'ros.ament_cmake' and name 'rov_intelligent'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extension 'ignore_ament_install'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extensions ['colcon_pkg']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extension 'colcon_pkg'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extensions ['colcon_meta']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extension 'colcon_meta'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extensions ['ros']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(rov_strategy) by extension 'ros'
+[0.273s] DEBUG:colcon.colcon_core.package_identification:Package 'rov_strategy' with type 'ros.ament_cmake' and name 'rov_strategy'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extensions ['colcon_meta']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extension 'colcon_meta'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extensions ['ros']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(rov_vision) by extension 'ros'
+[0.274s] DEBUG:colcon.colcon_core.package_identification:Package 'rov_vision' with type 'ros.ament_cmake' and name 'rov_vision'
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.295s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.296s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.309s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/emosver/emosver_rov/install
+[0.310s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/emosver/teknofest_2026/install
+[0.311s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 281 installed packages in /opt/ros/humble
+[0.313s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.350s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/realsense2_camera_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/realsense2_camera_msgs', 'merge_install': False, 'path': '/home/emosver/emosver_rov/realsense-ros/realsense2_camera_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_args' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_target' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_clean_cache' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_clean_first' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'cmake_force_configure' from command line to 'False'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'ament_cmake_args' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'catkin_cmake_args' from command line to 'None'
+[0.350s] Level 5:colcon.colcon_core.verb:set package 'rov_comm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.350s] DEBUG:colcon.colcon_core.verb:Building package 'rov_comm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/rov_comm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/rov_comm', 'merge_install': False, 'path': '/home/emosver/emosver_rov/rov_comm', 'symlink_install': False, 'test_result_base': None}
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_target' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_embedded' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] DEBUG:colcon.colcon_core.verb:Building package 'rov_embedded' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/rov_embedded', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/rov_embedded', 'merge_install': False, 'path': '/home/emosver/emosver_rov/rov_embedded', 'symlink_install': False, 'test_result_base': None}
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_target' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'rov_strategy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'rov_strategy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/rov_strategy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/rov_strategy', 'merge_install': False, 'path': '/home/emosver/emosver_rov/rov_strategy', 'symlink_install': False, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/realsense2_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/realsense2_camera', 'merge_install': False, 'path': '/home/emosver/emosver_rov/realsense-ros/realsense2_camera', 'symlink_install': False, 'test_result_base': None}
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.353s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/realsense2_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/realsense2_description', 'merge_install': False, 'path': '/home/emosver/emosver_rov/realsense-ros/realsense2_description', 'symlink_install': False, 'test_result_base': None}
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_target' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_clean_first' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'cmake_force_configure' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'ament_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_intelligent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.354s] DEBUG:colcon.colcon_core.verb:Building package 'rov_intelligent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/rov_intelligent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/rov_intelligent', 'merge_install': False, 'path': '/home/emosver/emosver_rov/rov_intelligent', 'symlink_install': False, 'test_result_base': None}
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_target' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.354s] Level 5:colcon.colcon_core.verb:set package 'rov_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.354s] DEBUG:colcon.colcon_core.verb:Building package 'rov_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/emosver/emosver_rov/build/rov_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/emosver/emosver_rov/install/rov_vision', 'merge_install': False, 'path': '/home/emosver/emosver_rov/rov_vision', 'symlink_install': False, 'test_result_base': None}
+[0.354s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.355s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.356s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/realsense-ros/realsense2_camera_msgs' with build type 'ament_cmake'
+[0.356s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/realsense-ros/realsense2_camera_msgs'
+[0.359s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.359s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.359s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.363s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/rov_comm' with build type 'ament_cmake'
+[0.363s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/rov_comm'
+[0.364s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.364s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.369s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/rov_embedded' with build type 'ament_cmake'
+[0.369s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/rov_embedded'
+[0.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.369s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.374s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/rov_strategy' with build type 'ament_cmake'
+[0.374s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/rov_strategy'
+[0.374s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.374s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.384s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_camera_msgs -- -j4 -l4
+[0.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_comm -- -j4 -l4
+[0.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.406s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.531s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_embedded
+[0.586s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_embedded)
+[0.591s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded' for CMake module files
+[0.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_embedded
+[0.592s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded' for CMake config files
+[0.594s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_embedded', 'cmake_prefix_path')
+[0.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.ps1'
+[0.596s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.dsv'
+[0.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.sh'
+[0.598s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib'
+[0.598s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/bin'
+[0.598s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib/pkgconfig/rov_embedded.pc'
+[0.598s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib/python3.10/site-packages'
+[0.599s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/bin'
+[0.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.ps1'
+[0.601s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.dsv'
+[0.602s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.sh'
+[0.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.bash'
+[0.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.zsh'
+[0.605s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_embedded/share/colcon-core/packages/rov_embedded)
+[0.606s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_embedded)
+[0.606s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded' for CMake module files
+[0.606s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded' for CMake config files
+[0.607s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_embedded', 'cmake_prefix_path')
+[0.607s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.ps1'
+[0.608s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.dsv'
+[0.608s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/hook/cmake_prefix_path.sh'
+[0.609s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib'
+[0.609s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/bin'
+[0.609s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib/pkgconfig/rov_embedded.pc'
+[0.609s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/lib/python3.10/site-packages'
+[0.610s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_embedded/bin'
+[0.610s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.ps1'
+[0.611s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.dsv'
+[0.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.sh'
+[0.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.bash'
+[0.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_embedded/share/rov_embedded/package.zsh'
+[0.614s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_embedded/share/colcon-core/packages/rov_embedded)
+[1.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_camera_msgs -- -j4 -l4
+[1.011s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_camera_msgs
+[1.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_comm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_comm -- -j4 -l4
+[1.044s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_comm
+[1.092s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[1.092s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs' for CMake module files
+[1.094s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs' for CMake config files
+[1.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_camera_msgs
+[1.095s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[1.095s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[1.096s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[1.096s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[1.097s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib'
+[1.098s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[1.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[1.099s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[1.099s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[1.100s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/bin'
+[1.100s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[1.101s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib/python3.10/site-packages'
+[1.101s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/bin'
+[1.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[1.103s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[1.103s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[1.104s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[1.105s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[1.105s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[1.106s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[1.106s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs' for CMake module files
+[1.107s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs' for CMake config files
+[1.108s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[1.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[1.110s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[1.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[1.112s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib'
+[1.112s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[1.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[1.113s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[1.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[1.115s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/bin'
+[1.115s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[1.115s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib/python3.10/site-packages'
+[1.115s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera_msgs/bin'
+[1.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[1.121s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[1.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[1.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[1.126s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[1.127s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[1.127s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/realsense-ros/realsense2_camera' with build type 'ament_cmake'
+[1.128s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/realsense-ros/realsense2_camera'
+[1.128s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.128s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.133s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/realsense-ros/realsense2_description' with build type 'ament_cmake'
+[1.134s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/realsense-ros/realsense2_description'
+[1.134s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.134s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.143s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_camera -- -j4 -l4
+[1.144s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_comm)
+[1.144s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm' for CMake module files
+[1.145s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm' for CMake config files
+[1.146s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_comm', 'cmake_prefix_path')
+[1.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.ps1'
+[1.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_comm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_comm
+[1.147s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.dsv'
+[1.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.sh'
+[1.149s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib'
+[1.149s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_comm', 'ld_library_path_lib')
+[1.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.ps1'
+[1.150s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.dsv'
+[1.150s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.sh'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/bin'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib/pkgconfig/rov_comm.pc'
+[1.151s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib/python3.10/site-packages'
+[1.152s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/bin'
+[1.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.ps1'
+[1.153s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.dsv'
+[1.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.sh'
+[1.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.bash'
+[1.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.zsh'
+[1.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_comm/share/colcon-core/packages/rov_comm)
+[1.156s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_comm)
+[1.156s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm' for CMake module files
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm' for CMake config files
+[1.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_comm', 'cmake_prefix_path')
+[1.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.ps1'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.dsv'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/cmake_prefix_path.sh'
+[1.160s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib'
+[1.160s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_comm', 'ld_library_path_lib')
+[1.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.ps1'
+[1.161s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.dsv'
+[1.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/hook/ld_library_path_lib.sh'
+[1.162s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/bin'
+[1.162s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib/pkgconfig/rov_comm.pc'
+[1.162s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/lib/python3.10/site-packages'
+[1.163s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_comm/bin'
+[1.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.ps1'
+[1.164s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.dsv'
+[1.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.sh'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.bash'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.zsh'
+[1.167s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_comm/share/colcon-core/packages/rov_comm)
+[1.168s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/rov_intelligent' with build type 'ament_cmake'
+[1.168s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/rov_intelligent'
+[1.168s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.168s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_description': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_description -- -j4 -l4
+[1.188s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[1.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_description -- -j4 -l4
+[1.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_description': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_description
+[1.253s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description' for CMake module files
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description' for CMake config files
+[1.255s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[1.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[1.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_description
+[1.256s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[1.257s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/bin'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/lib/python3.10/site-packages'
+[1.259s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/bin'
+[1.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.ps1'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.dsv'
+[1.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.sh'
+[1.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.bash'
+[1.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.zsh'
+[1.262s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[1.263s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[1.263s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description' for CMake module files
+[1.264s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description' for CMake config files
+[1.264s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[1.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[1.265s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[1.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[1.266s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/bin'
+[1.266s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[1.266s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/lib/python3.10/site-packages'
+[1.267s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_description/bin'
+[1.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.ps1'
+[1.269s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.dsv'
+[1.269s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.sh'
+[1.270s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.bash'
+[1.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_description/share/realsense2_description/package.zsh'
+[1.271s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[1.272s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/emosver/emosver_rov/rov_vision' with build type 'ament_cmake'
+[1.272s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/emosver/emosver_rov/rov_vision'
+[1.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.273s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_camera -- -j4 -l4
+[1.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_camera
+[1.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_vision': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_vision -- -j4 -l4
+[1.305s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[1.305s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera' for CMake module files
+[1.307s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera' for CMake config files
+[1.309s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[1.309s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[1.310s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[1.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[1.312s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib'
+[1.313s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[1.313s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[1.314s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[1.315s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[1.315s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[1.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_intelligent
+[1.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble LD_LIBRARY_PATH=/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/emosver/emosver_rov/build/realsense2_camera
+[1.316s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/bin'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib/python3.10/site-packages'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/bin'
+[1.318s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[1.319s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[1.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.sh'
+[1.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.bash'
+[1.322s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[1.323s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[1.324s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[1.324s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera' for CMake module files
+[1.326s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera' for CMake config files
+[1.326s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[1.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[1.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[1.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[1.328s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib'
+[1.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[1.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/bin'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/lib/python3.10/site-packages'
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/realsense2_camera/bin'
+[1.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[1.333s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[1.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.sh'
+[1.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.bash'
+[1.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[1.335s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[1.337s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_intelligent)
+[1.337s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent' for CMake module files
+[1.338s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent' for CMake config files
+[1.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_intelligent
+[1.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_intelligent', 'cmake_prefix_path')
+[1.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.ps1'
+[1.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.dsv'
+[1.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.sh'
+[1.342s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib'
+[1.342s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/bin'
+[1.342s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib/pkgconfig/rov_intelligent.pc'
+[1.342s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib/python3.10/site-packages'
+[1.343s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/bin'
+[1.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.ps1'
+[1.344s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.dsv'
+[1.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.sh'
+[1.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.bash'
+[1.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.zsh'
+[1.347s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_intelligent/share/colcon-core/packages/rov_intelligent)
+[1.348s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_intelligent)
+[1.348s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent' for CMake module files
+[1.349s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent' for CMake config files
+[1.349s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_intelligent', 'cmake_prefix_path')
+[1.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.ps1'
+[1.350s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.dsv'
+[1.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/hook/cmake_prefix_path.sh'
+[1.352s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib'
+[1.352s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/bin'
+[1.352s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib/pkgconfig/rov_intelligent.pc'
+[1.352s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/lib/python3.10/site-packages'
+[1.353s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_intelligent/bin'
+[1.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.ps1'
+[1.354s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.dsv'
+[1.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.sh'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.bash'
+[1.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_intelligent/share/rov_intelligent/package.zsh'
+[1.357s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_intelligent/share/colcon-core/packages/rov_intelligent)
+[1.423s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_vision' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_vision -- -j4 -l4
+[1.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_vision': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_vision
+[1.436s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_vision)
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision' for CMake module files
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision' for CMake config files
+[1.438s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_vision' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_vision
+[1.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_vision', 'cmake_prefix_path')
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.ps1'
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.dsv'
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.sh'
+[1.440s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib'
+[1.440s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/bin'
+[1.440s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib/pkgconfig/rov_vision.pc'
+[1.441s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib/python3.10/site-packages'
+[1.441s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/bin'
+[1.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.ps1'
+[1.442s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.dsv'
+[1.443s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.sh'
+[1.443s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.bash'
+[1.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.zsh'
+[1.444s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_vision/share/colcon-core/packages/rov_vision)
+[1.445s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_vision)
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision' for CMake module files
+[1.446s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision' for CMake config files
+[1.446s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_vision', 'cmake_prefix_path')
+[1.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.ps1'
+[1.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.dsv'
+[1.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/hook/cmake_prefix_path.sh'
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib'
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/bin'
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib/pkgconfig/rov_vision.pc'
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/lib/python3.10/site-packages'
+[1.449s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_vision/bin'
+[1.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.ps1'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.dsv'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.sh'
+[1.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.bash'
+[1.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.zsh'
+[1.452s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_vision/share/colcon-core/packages/rov_vision)
+[5.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[5.226s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_strategy
+[5.252s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_strategy)
+[5.252s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy' for CMake module files
+[5.253s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_strategy
+[5.253s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy' for CMake config files
+[5.254s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_strategy', 'cmake_prefix_path')
+[5.254s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.ps1'
+[5.254s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.dsv'
+[5.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.sh'
+[5.255s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib'
+[5.256s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/bin'
+[5.256s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib/pkgconfig/rov_strategy.pc'
+[5.256s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib/python3.10/site-packages'
+[5.256s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/bin'
+[5.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.ps1'
+[5.257s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.dsv'
+[5.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.sh'
+[5.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.bash'
+[5.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.zsh'
+[5.260s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_strategy/share/colcon-core/packages/rov_strategy)
+[5.261s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rov_strategy)
+[5.261s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy' for CMake module files
+[5.261s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy' for CMake config files
+[5.262s] Level 1:colcon.colcon_core.shell:create_environment_hook('rov_strategy', 'cmake_prefix_path')
+[5.262s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.ps1'
+[5.262s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.dsv'
+[5.263s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/hook/cmake_prefix_path.sh'
+[5.263s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib'
+[5.263s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/bin'
+[5.263s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib/pkgconfig/rov_strategy.pc'
+[5.264s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/lib/python3.10/site-packages'
+[5.264s] Level 1:colcon.colcon_core.environment:checking '/home/emosver/emosver_rov/install/rov_strategy/bin'
+[5.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.ps1'
+[5.265s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.dsv'
+[5.265s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.sh'
+[5.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.bash'
+[5.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.zsh'
+[5.267s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/emosver/emosver_rov/install/rov_strategy/share/colcon-core/packages/rov_strategy)
+[5.267s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.267s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.268s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.269s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.269s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emosver/emosver_rov/install/local_setup.ps1'
+[5.270s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/emosver/emosver_rov/install/_local_setup_util_ps1.py'
+[5.272s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emosver/emosver_rov/install/setup.ps1'
+[5.273s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emosver/emosver_rov/install/local_setup.sh'
+[5.274s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/emosver/emosver_rov/install/_local_setup_util_sh.py'
+[5.275s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emosver/emosver_rov/install/setup.sh'
+[5.276s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emosver/emosver_rov/install/local_setup.bash'
+[5.277s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emosver/emosver_rov/install/setup.bash'
+[5.278s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/emosver/emosver_rov/install/local_setup.zsh'
+[5.279s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/emosver/emosver_rov/install/setup.zsh'

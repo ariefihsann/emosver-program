@@ -1,0 +1,11 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:38:36:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%f[m[K’ expects argument of type ‘[01m[Kdouble[m[K’, but argument 2 has type ‘[01m[K__gnu_cxx::__alloc_traits<std::allocator<int>, int>::value_type[m[K’ {aka ‘[01m[Kint[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   38 |             printf("ALT CALLBACK: [01;35m[K%f[m[K\n", msg->data[2]);
+      |                                   [01;35m[K~^[m[K
+      |                                    [01;35m[K|[m[K
+      |                                    [01;35m[Kdouble[m[K
+      |                                   [32m[K%d[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:99:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   99 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+      |               [01;35m[K~~~~~~^~~[m[K

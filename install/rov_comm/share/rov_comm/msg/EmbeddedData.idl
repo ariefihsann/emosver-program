@@ -1,0 +1,43 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rov_comm/msg/EmbeddedData.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module rov_comm {
+  module msg {
+    @verbatim (language="comment", text=
+      "EmbeddedData.msg" "\n"
+      "Data dari EmbeddedNode → BrokerNode" "\n"
+      "Topic: /rov/internal/embedded")
+    struct EmbeddedData {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "--- Posisi & Orientasi (IMU / DVL) ---")
+      float pos_x;
+
+      float pos_y;
+
+      float pos_z;
+
+      float heading;
+
+      float depth;
+
+      float roll;
+
+      float pitch;
+
+      @verbatim (language="comment", text=
+        "--- Baterai ---")
+      float battery_v;
+
+      float battery_pct;
+
+      @verbatim (language="comment", text=
+        "--- Status ---")
+      boolean arm_status;
+    };
+  };
+};

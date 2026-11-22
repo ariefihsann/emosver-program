@@ -1,0 +1,4 @@
+Invoking command in '/home/emosver/emosver_rov/build/rov_pixhawk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_pixhawk -- -j4 -l4
+Invoked command in '/home/emosver/emosver_rov/build/rov_pixhawk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_pixhawk -- -j4 -l4
+Invoking command in '/home/emosver/emosver_rov/build/rov_pixhawk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_pixhawk
+Invoked command in '/home/emosver/emosver_rov/build/rov_pixhawk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_pixhawk

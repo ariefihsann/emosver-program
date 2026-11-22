@@ -1,0 +1,57 @@
+[0.014s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.052s] [35m[1mConsolidate compiler generated dependencies of target rov_intelligent_node[0m
+[0.072s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[0.072s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[3.148s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.148s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.149s]                  from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:23[m[K,
+[3.149s]                  from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1[m[K:
+[3.149s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::onWatchdog()[m[K’:
+[3.149s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before numeric constant
+[3.149s]    59 | #define DISARM [01;31m[K0[m[K
+[3.149s]       |                [01;31m[K^[m[K
+[3.149s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:575:116:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+[3.149s]   575 |                          TIMEOUT_BEHAVIOR == TimeoutBehavior::HOLD ? "HOLD" : TIMEOUT_BEHAVIOR == TimeoutBehavior::[01;36m[KDISARM[m[K ? "DISARM"
+[3.149s]       |                                                                                                                    [01;36m[K^~~~~~[m[K
+[3.150s] In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1[m[K:
+[3.150s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::applyTimeoutBehavior()[m[K’:
+[3.150s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before numeric constant
+[3.150s]    59 | #define DISARM [01;31m[K0[m[K
+[3.150s]       |                [01;31m[K^[m[K
+[3.150s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:638:27:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+[3.151s]   638 |     case TimeoutBehavior::[01;36m[KDISARM[m[K:
+[3.151s]       |                           [01;36m[K^~~~~~[m[K
+[3.151s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:638:25:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K:[m[K’ before numeric constant
+[3.151s]   638 |     case TimeoutBehavior[01;31m[K:[m[K:DISARM:
+[3.151s]       |                         [01;31m[K^[m[K
+[3.151s]       |                         [32m[K:[m[K
+[3.151s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:638:33:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K:[m[K’ token
+[3.151s]   638 |     case TimeoutBehavior::DISARM[01;31m[K:[m[K
+[3.151s]       |                                 [01;31m[K^[m[K
+[3.152s] In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1[m[K:
+[3.152s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.152s]    59 | #define DISARM [01;35m[K0[m[K
+[3.152s]       |                [01;35m[K^[m[K
+[3.152s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:638:27:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+[3.152s]   638 |     case TimeoutBehavior::[01;36m[KDISARM[m[K:
+[3.152s]       |                           [01;36m[K^~~~~~[m[K
+[3.152s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:603:12:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KDISARMING[m[K’ not handled in switch [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wswitch-Wswitch]8;;[m[K]
+[3.152s]   603 |     switch [01;35m[K([m[KTIMEOUT_BEHAVIOR)
+[3.152s]       |            [01;35m[K^[m[K
+[3.152s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::onStatsLog()[m[K’:
+[3.152s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:663:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.152s]   663 |     auto [01;35m[Kmode[m[K = current_mission_.load(std::memory_order_relaxed);
+[3.153s]       |          [01;35m[K^~~~[m[K
+[7.057s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[7.057s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[7.057s] gmake: *** [Makefile:146: all] Error 2
+[7.059s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4

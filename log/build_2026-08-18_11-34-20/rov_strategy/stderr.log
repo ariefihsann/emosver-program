@@ -1,0 +1,46 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2553:12:[m[K [01;35m[Kwarning: [m[Kmissing terminating ' character
+ 2553 |     case 1:[01;35m[K'[m[K
+      |            [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2553:12:[m[K [01;31m[Kerror: [m[Kmissing terminating ' character
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2554:7:[m[K [01;35m[Kwarning: [m[Kmissing terminating " character
+ 2554 |     /?[01;35m[K"[m[K
+      |       [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2554:7:[m[K [01;31m[Kerror: [m[Kmissing terminating " character
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2556:5:[m[K [01;35m[Kwarning: [m[Kmissing terminating ' character
+ 2556 |     [01;35m[K'[m[K;"
+      |     [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2556:5:[m[K [01;31m[Kerror: [m[Kmissing terminating ' character
+ 2556 |     [01;31m[K';"[m[K
+      |     [01;31m[K^~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2557:5:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K\[m[K’ in program
+ 2557 |     [01;31m[K\[m[K'?"
+      |     [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2557:6:[m[K [01;35m[Kwarning: [m[Kmissing terminating ' character
+ 2557 |     \[01;35m[K'[m[K?"
+      |      [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2557:6:[m[K [01;31m[Kerror: [m[Kmissing terminating ' character
+ 2557 |     \[01;31m[K'?"[m[K
+      |      [01;31m[K^~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2558:5:[m[K [01;35m[Kwarning: [m[Kmissing terminating ' character
+ 2558 |     [01;35m[K'[m[K
+      |     [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2558:5:[m[K [01;31m[Kerror: [m[Kmissing terminating ' character
+In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:54:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   54 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+      |               [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid startegy_main_autonomous_test()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2554:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K/[m[K’ token
+ 2554 |     [01;31m[K/[m[K?"
+      |     [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2554:6:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K?[m[K’ token
+ 2554 |     /[01;31m[K?[m[K"
+      |      [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2559:54:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K:[m[K’ before ‘[01m[K;[m[K’ token
+ 2559 |         printf("Step 1: Waiting for start button.\n")[01;31m[K;[m[K
+      |                                                      [01;31m[K^[m[K
+      |                                                      [32m[K:[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:2559:54:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K;[m[K’ token
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

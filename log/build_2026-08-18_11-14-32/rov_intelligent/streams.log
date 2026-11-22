@@ -1,0 +1,25 @@
+[0.016s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.108s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[0.119s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[4.339s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::onStatsLog()[m[K’:
+[4.339s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:658:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.339s]   658 |     auto [01;35m[Kmode[m[K = current_mission_.load(std::memory_order_relaxed);
+[4.339s]       |          [01;35m[K^~~~[m[K
+[4.361s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In lambda function:
+[4.361s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1072:85:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct RovIntelligent::PixhawkState[m[K’ has no member named ‘[01m[Klast_arming_call[m[K’
+[4.361s]  1072 |         if (cmd.arming != ph_state_[ph_idx].arming && cooldown_ok(ph_state_[ph_idx].[01;31m[Klast_arming_call[m[K))
+[4.361s]       |                                                                                     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[4.362s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1075:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct RovIntelligent::PixhawkState[m[K’ has no member named ‘[01m[Klast_arming_call[m[K’
+[4.362s]  1075 |             ph_state_[ph_idx].[01;31m[Klast_arming_call[m[K = now;
+[4.362s]       |                               [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[4.362s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In lambda function:
+[4.363s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1084:81:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct RovIntelligent::PixhawkState[m[K’ has no member named ‘[01m[Klast_mode_call[m[K’
+[4.363s]  1084 |         if (cmd.mode != ph_state_[ph_idx].mode && cooldown_ok(ph_state_[ph_idx].[01;31m[Klast_mode_call[m[K))
+[4.363s]       |                                                                                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[4.363s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1087:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct RovIntelligent::PixhawkState[m[K’ has no member named ‘[01m[Klast_mode_call[m[K’
+[4.364s]  1087 |             ph_state_[ph_idx].[01;31m[Klast_mode_call[m[K = now;
+[4.364s]       |                               [01;31m[K^~~~~~~~~~~~~~[m[K
+[9.365s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[9.366s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[9.366s] gmake: *** [Makefile:146: all] Error 2
+[9.368s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4

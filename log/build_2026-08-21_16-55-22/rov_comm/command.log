@@ -1,0 +1,1 @@
+Invoking command in '/home/guntur/emosver_rov/build/rov_comm': /usr/local/bin/cmake --build /home/guntur/emosver_rov/build/rov_comm -- -j4 -l4

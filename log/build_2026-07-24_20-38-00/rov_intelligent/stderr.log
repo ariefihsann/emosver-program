@@ -1,0 +1,8 @@
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::applyCommand()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:345:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kforward[m[K’; did you mean ‘[01m[Kcmd_forward[m[K’?
+  345 |     printf("FORWARDDDDD %f\n", local_cmd.[01;31m[Kforward[m[K);
+      |                                          [01;31m[K^~~~~~~[m[K
+      |                                          [32m[Kcmd_forward[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

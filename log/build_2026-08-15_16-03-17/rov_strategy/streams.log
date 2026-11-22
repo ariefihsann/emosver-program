@@ -1,0 +1,18 @@
+[0.031s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.101s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.174s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[0.179s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.517s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:311:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kvoid wait_sec(float, int)[m[K’
+[3.517s]   311 | void [01;31m[Kwait_sec[m[K(float sec, int next_step) {
+[3.517s]       |      [01;31m[K^~~~~~~~[m[K
+[3.518s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:296:6:[m[K [01;36m[Knote: [m[K‘[01m[Kvoid wait_sec(float, int)[m[K’ previously defined here
+[3.518s]   296 | void [01;36m[Kwait_sec[m[K(float sec, int step) {
+[3.518s]       |      [01;36m[K^~~~~~~~[m[K
+[3.552s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[3.552s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:50:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[3.552s]    50 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+[3.552s]       |               [01;35m[K^~~~~~~~~~~~~~[m[K
+[11.012s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[11.012s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[11.012s] gmake: *** [Makefile:146: all] Error 2
+[11.014s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

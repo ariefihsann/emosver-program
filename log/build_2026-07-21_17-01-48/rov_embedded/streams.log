@@ -1,0 +1,19 @@
+[0.015s] Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.090s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_embedded_node.dir/src/embedded.cpp.o[0m
+[0.092s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_embedded_node.dir/src/main.cpp.o[0m
+[0.407s] In file included from [01m[K/home/emosver/emosver_rov/rov_embedded/src/main.cpp:1[m[K:
+[0.408s] [01m[K/home/emosver/emosver_rov/rov_embedded/src/embedded.hpp:4:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/int32_multi_array.hpp: No such file or directory
+[0.408s]     4 | #include [01;31m[K<std_msgs/msg/int32_multi_array.hpp>[m[K
+[0.408s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.408s] compilation terminated.
+[0.408s] gmake[2]: *** [CMakeFiles/rov_embedded_node.dir/build.make:76: CMakeFiles/rov_embedded_node.dir/src/main.cpp.o] Error 1
+[0.409s] gmake[2]: *** Waiting for unfinished jobs....
+[0.414s] In file included from [01m[K/home/emosver/emosver_rov/rov_embedded/src/embedded.cpp:1[m[K:
+[0.414s] [01m[K/home/emosver/emosver_rov/rov_embedded/src/embedded.hpp:4:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/int32_multi_array.hpp: No such file or directory
+[0.415s]     4 | #include [01;31m[K<std_msgs/msg/int32_multi_array.hpp>[m[K
+[0.415s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.415s] compilation terminated.
+[0.418s] gmake[2]: *** [CMakeFiles/rov_embedded_node.dir/build.make:90: CMakeFiles/rov_embedded_node.dir/src/embedded.cpp.o] Error 1
+[0.418s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_embedded_node.dir/all] Error 2
+[0.418s] gmake: *** [Makefile:146: all] Error 2
+[0.422s] Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4

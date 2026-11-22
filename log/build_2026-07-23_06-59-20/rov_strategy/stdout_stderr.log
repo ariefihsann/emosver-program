@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid start_button(uint8_t)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:41:8:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   41 |     if([01;31m[K)[m[K
+      |        [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:42:1:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+   42 | [01;31m[K}[m[K
+      | [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:40:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstep[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   40 | void start_button([01;35m[Kuint8_t step[m[K) {
+      |                   [01;35m[K~~~~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

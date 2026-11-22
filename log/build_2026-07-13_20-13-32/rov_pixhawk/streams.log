@@ -1,0 +1,42 @@
+[0.012s] Invoking command in '/home/emosver/emosver_rov/build/rov_pixhawk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/emosver/emosver_rov/rov_pixhawk -DCMAKE_INSTALL_PREFIX=/home/emosver/emosver_rov/install/rov_pixhawk
+[0.068s] -- The C compiler identification is GNU 11.4.0
+[0.125s] -- The CXX compiler identification is GNU 11.4.0
+[0.133s] -- Detecting C compiler ABI info
+[0.205s] -- Detecting C compiler ABI info - done
+[0.213s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.213s] -- Detecting C compile features
+[0.213s] -- Detecting C compile features - done
+[0.216s] -- Detecting CXX compiler ABI info
+[0.299s] -- Detecting CXX compiler ABI info - done
+[0.308s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.308s] -- Detecting CXX compile features
+[0.308s] -- Detecting CXX compile features - done
+[0.311s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.472s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.566s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.648s] -- Added test 'lint_cmake' to check CMake code style
+[0.650s] -- Added test 'xmllint' to check XML markup files
+[0.651s] -- Configuring done
+[0.654s] -- Generating done
+[0.656s] -- Build files have been written to: /home/emosver/emosver_rov/build/rov_pixhawk
+[0.661s] Invoked command in '/home/emosver/emosver_rov/build/rov_pixhawk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/emosver/emosver_rov/rov_pixhawk -DCMAKE_INSTALL_PREFIX=/home/emosver/emosver_rov/install/rov_pixhawk
+[0.663s] Invoking command in '/home/emosver/emosver_rov/build/rov_pixhawk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_pixhawk -- -j4 -l4
+[0.701s] Invoked command in '/home/emosver/emosver_rov/build/rov_pixhawk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_pixhawk -- -j4 -l4
+[0.712s] Invoking command in '/home/emosver/emosver_rov/build/rov_pixhawk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_pixhawk
+[0.719s] -- Install configuration: ""
+[0.720s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/ament_index/resource_index/package_run_dependencies/rov_pixhawk
+[0.721s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/ament_index/resource_index/parent_prefix_path/rov_pixhawk
+[0.721s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/environment/ament_prefix_path.sh
+[0.721s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/environment/ament_prefix_path.dsv
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/environment/path.sh
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/environment/path.dsv
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/local_setup.bash
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/local_setup.sh
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/local_setup.zsh
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/local_setup.dsv
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/package.dsv
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/ament_index/resource_index/packages/rov_pixhawk
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/cmake/rov_pixhawkConfig.cmake
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/cmake/rov_pixhawkConfig-version.cmake
+[0.722s] -- Installing: /home/emosver/emosver_rov/install/rov_pixhawk/share/rov_pixhawk/package.xml
+[0.724s] Invoked command in '/home/emosver/emosver_rov/build/rov_pixhawk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_pixhawk

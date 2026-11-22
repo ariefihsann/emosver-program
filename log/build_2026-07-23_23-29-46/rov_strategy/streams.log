@@ -1,0 +1,17 @@
+[0.024s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.098s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.149s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.798s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[3.798s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:46:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.798s]    46 |         start = [01;31m[Kthis[m[K->get_clock()->now();
+[3.799s]       |                 [01;31m[K^~~~[m[K
+[3.799s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:48:10:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.799s]    48 |     if((([01;31m[Kthis[m[K->get_clock()->now()) - start).seconds() >=  3.0) step_main = step;
+[3.799s]       |          [01;31m[K^~~~[m[K
+[3.799s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:40:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.799s]    40 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+[3.799s]       |               [01;35m[K~~~~~~^~~[m[K
+[6.945s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[6.945s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[6.945s] gmake: *** [Makefile:146: all] Error 2
+[6.947s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

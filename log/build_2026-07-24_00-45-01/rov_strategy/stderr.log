@@ -1,0 +1,4 @@
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:98:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   98 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+      |               [01;35m[K~~~~~~^~~[m[K

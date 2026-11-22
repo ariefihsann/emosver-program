@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[100%] [32m[1mLinking CXX executable rov_strategy_node[0m

@@ -1,0 +1,17 @@
+/home/emosver/emosver_rov/install/rov_vision/lib/rov_vision/rov_vision_node
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/launch/vision.launch.py
+/home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/package_run_dependencies/rov_vision
+/home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/parent_prefix_path/rov_vision
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.sh
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.dsv
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.sh
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.dsv
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.bash
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.sh
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.zsh
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.dsv
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.dsv
+/home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/packages/rov_vision
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig.cmake
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig-version.cmake
+/home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.xml

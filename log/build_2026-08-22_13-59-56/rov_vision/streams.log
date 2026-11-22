@@ -1,0 +1,56 @@
+[0.051s] Invoking command in '/home/emosver/emosver_rov/build/rov_vision': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_vision -- -j4 -l4
+[0.131s] [ 20%] [34m[1mAutomatic MOC for target rov_vision_node[0m
+[0.182s] [ 20%] Built target rov_vision_node_autogen
+[0.255s] [ 40%] [32mBuilding CXX object CMakeFiles/rov_vision_node.dir/src/rov_vision/rov_vision.cpp.o[0m
+[4.186s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:[m[K In constructor ‘[01m[KRovVision::RovVision(int)[m[K’:
+[4.186s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:23:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.186s]    23 |         [01;35m[K.[m[Kdevice_id = 2,
+[4.186s]       |         [01;35m[K^[m[K
+[4.186s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:24:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.186s]    24 |         [01;35m[K.[m[Ktopic = "cam1/compressed",
+[4.186s]       |         [01;35m[K^[m[K
+[4.186s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:25:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.186s]    25 |         [01;35m[K.[m[Kframe_id = "cam1",
+[4.186s]       |         [01;35m[K^[m[K
+[4.186s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:28:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.186s]    28 |         [01;35m[K.[m[Ktry_mjpeg_passthrough = false};
+[4.186s]       |         [01;35m[K^[m[K
+[4.187s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:30:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.187s]    30 |         [01;35m[K.[m[Kdevice_id = 0, // 2
+[4.187s]       |         [01;35m[K^[m[K
+[4.187s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:31:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.187s]    31 |         [01;35m[K.[m[Ktopic = "cam2/compressed",
+[4.187s]       |         [01;35m[K^[m[K
+[4.187s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:32:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.187s]    32 |         [01;35m[K.[m[Kframe_id = "cam2",
+[4.187s]       |         [01;35m[K^[m[K
+[4.187s] [01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:33:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.187s]    33 |         [01;35m[K.[m[Ktry_mjpeg_passthrough = true};
+[4.187s]       |         [01;35m[K^[m[K
+[8.944s] [ 60%] [32m[1mLinking CXX executable rov_vision_node[0m
+[9.587s] [100%] Built target rov_vision_node
+[9.598s] Invoked command in '/home/emosver/emosver_rov/build/rov_vision' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_vision -- -j4 -l4
+[9.600s] Invoking command in '/home/emosver/emosver_rov/build/rov_vision': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_vision
+[9.609s] -- Install configuration: ""
+[9.609s] -- Installing: /home/emosver/emosver_rov/install/rov_vision/lib/rov_vision/rov_vision_node
+[9.610s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_vision/lib/rov_vision/rov_vision_node" to ""
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/include/rov_vision
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/include/rov_vision/rov_vision
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/launch
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/launch/vision.launch.py
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/package_run_dependencies/rov_vision
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/parent_prefix_path/rov_vision
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.sh
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/ament_prefix_path.dsv
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.sh
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/environment/path.dsv
+[9.610s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.bash
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.sh
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.zsh
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/local_setup.dsv
+[9.611s] -- Installing: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.dsv
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/ament_index/resource_index/packages/rov_vision
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig.cmake
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/cmake/rov_visionConfig-version.cmake
+[9.611s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_vision/share/rov_vision/package.xml
+[9.613s] Invoked command in '/home/emosver/emosver_rov/build/rov_vision' returned '0': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_vision

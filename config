@@ -1,0 +1,22 @@
+ROS_VERSION="humble" # ROS version
+PACKAGE_NAME="rov_comm" # Name of the package
+WORKSPACE_NAME="emosver_rov" # Name of the workspace
+USER=$(whoami) # Get the current username
+
+source /opt/ros/${ROS_VERSION}/setup.bash
+source /home/${USER}/${WORKSPACE_NAME}/install/setup.bash
+
+# source /opt/ros/${ROS_VERSION}/setup.bash
+# source /home/${USER}/${WORKSPACE_NAME}/devel/setup.bash
+
+export ROV_ID=1
+
+export ROS_DOMAIN_ID=26
+# export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+# export CYCLONEDDS_URI=file:///home/emosver/emosver_rov/rov_comm/cyclonedds_config.xml
+# export CYCLONEDDS_LOG_LEVEL=info
+
+# export LD_LIBRARY_PATH=$(echo $LD_LIBRARY_PATH | tr ':' '\n' | grep -v '^/usr/local/lib' | grep -v '/home/${USER}/cyclonedds' | tr '\n' ':' | sed 's/:$//')
+
+# export LD_PRELOAD=/opt/ros/foxy/lib/x86_64-linux-gnu/libddsc.so.0

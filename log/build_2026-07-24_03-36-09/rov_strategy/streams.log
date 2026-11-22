@@ -1,0 +1,39 @@
+[0.017s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.081s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.126s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[0.128s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[3.828s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:25:1:[m[K [01;31m[Kerror: [m[K‘[01m[KBaseCommand[m[K’ does not name a type
+[3.829s]    25 | [01;31m[KBaseCommand[m[K cmd;
+[3.829s]       | [01;31m[K^~~~~~~~~~~[m[K
+[3.829s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:26:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd[m[K’ does not name a type
+[3.829s]    26 | [01;31m[Kcmd[m[K.controller_handler = HANDLER_GCS;
+[3.830s]       | [01;31m[K^~~[m[K
+[3.849s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[3.849s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:107:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.849s]   107 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+[3.849s]       |               [01;35m[K~~~~~~^~~[m[K
+[3.853s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid rov_target_depth(float, int&)[m[K’:
+[3.853s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:120:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd[m[K’ was not declared in this scope
+[3.853s]   120 |     [01;31m[Kcmd[m[K.cmd_throttle = 1600;   // descend
+[3.854s]       |     [01;31m[K^~~[m[K
+[3.859s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:121:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher[m[K’ was not declared in this scope
+[3.859s]   121 |     [01;31m[Kpublisher[m[K->publish(cmd);
+[3.859s]       |     [01;31m[K^~~~~~~~~[m[K
+[3.863s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:123:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepht[m[K’ was not declared in this scope; did you mean ‘[01m[Kdepth[m[K’?
+[3.863s]   123 |     if(depth >= (target_depth-0.02) && [01;31m[Kdepht[m[K <= (target_depth+0.02)) {
+[3.863s]       |                                        [01;31m[K^~~~~[m[K
+[3.864s]       |                                        [32m[Kdepth[m[K
+[4.084s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.084s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:37:31:[m[K [01;31m[Kerror: [m[Kcannot bind non-const lvalue reference of type ‘[01m[Kint&[m[K’ to an rvalue of type ‘[01m[Kint[m[K’
+[4.084s]    37 |         rov_target_depth(0.5, [01;31m[K4[m[K);
+[4.084s]       |                               [01;31m[K^[m[K
+[4.086s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[4.086s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:26:48:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rov_target_depth(float, int&)[m[K’
+[4.086s]    26 | void rov_target_depth(float target_depth, [01;36m[Kint &step[m[K);
+[4.086s]       |                                           [01;36m[K~~~~~^~~~[m[K
+[4.785s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:76: CMakeFiles/rov_strategy_node.dir/src/main.cpp.o] Error 1
+[4.785s] gmake[2]: *** Waiting for unfinished jobs....
+[9.576s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[9.576s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[9.576s] gmake: *** [Makefile:146: all] Error 2
+[9.577s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

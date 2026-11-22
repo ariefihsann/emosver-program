@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rov_comm/msg/VisionData.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module rov_comm {
+  module msg {
+    @verbatim (language="comment", text=
+      "VisionData.msg" "\n"
+      "Data dari VisionNode → BrokerNode" "\n"
+      "Topic: /rov/internal/vision")
+    struct VisionData {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "TODO: Isi sesuai output vision pipeline ROV Anda" "\n"
+        "Contoh:" "\n"
+        "bool    object_detected" "\n"
+        "float32 object_x" "\n"
+        "float32 object_y" "\n"
+        "float32 object_dist" "\n"
+        "int32   object_class" "\n"
+        "Placeholder agar file valid saat build")
+      boolean placeholder;
+    };
+  };
+};

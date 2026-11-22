@@ -1,0 +1,99 @@
+[0.034s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.144s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[0.156s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.232s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.233s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_lat[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.233s]    17 | extern double [01;35m[Kaccurate_lat[m[K = 0.0, accurate_lon = 0.0;
+[3.233s]       |               [01;35m[K^~~~~~~~~~~~[m[K
+[3.233s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_lon[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.233s]    17 | extern double accurate_lat = 0.0, [01;35m[Kaccurate_lon[m[K = 0.0;
+[3.234s]       |                                   [01;35m[K^~~~~~~~~~~~[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:18:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_h_acc[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.234s]    18 | extern uint32_t [01;35m[Kaccurate_h_acc[m[K = UINT32_MAX;
+[3.234s]       |                 [01;35m[K^~~~~~~~~~~~~~[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:19:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_satellites[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.234s]    19 | extern uint8_t [01;35m[Kaccurate_satellites[m[K = 0;
+[3.234s]       |                [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.234s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:20:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_fix_type[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.234s]    20 | extern uint8_t [01;35m[Kaccurate_fix_type[m[K = 0;
+[3.234s]       |                [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[3.235s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:21:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_position_valid[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.235s]    21 | extern bool [01;35m[Kaccurate_position_valid[m[K = false;
+[3.235s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.242s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[3.242s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_lat[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.242s]    17 | extern double [01;35m[Kaccurate_lat[m[K = 0.0, accurate_lon = 0.0;
+[3.242s]       |               [01;35m[K^~~~~~~~~~~~[m[K
+[3.242s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:35:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_lon[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.242s]    17 | extern double accurate_lat = 0.0, [01;35m[Kaccurate_lon[m[K = 0.0;
+[3.242s]       |                                   [01;35m[K^~~~~~~~~~~~[m[K
+[3.242s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:18:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_h_acc[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.242s]    18 | extern uint32_t [01;35m[Kaccurate_h_acc[m[K = UINT32_MAX;
+[3.242s]       |                 [01;35m[K^~~~~~~~~~~~~~[m[K
+[3.242s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:19:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_satellites[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.242s]    19 | extern uint8_t [01;35m[Kaccurate_satellites[m[K = 0;
+[3.243s]       |                [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.243s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:20:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_fix_type[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.243s]    20 | extern uint8_t [01;35m[Kaccurate_fix_type[m[K = 0;
+[3.243s]       |                [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[3.243s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:21:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kaccurate_position_valid[m[K’ initialized and declared ‘[01m[Kextern[m[K’
+[3.243s]    21 | extern bool [01;35m[Kaccurate_position_valid[m[K = false;
+[3.243s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.244s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[3.244s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:24:63:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%f[m[K’ expects argument of type ‘[01m[Kdouble[m[K’, but argument 4 has type ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.244s]    24 |       printf("Altittude: %f | Lontittude: %f | Satellites: [01;35m[K%f[m[K", accurate_lat, accurate_lon, [32m[Kaccurate_satellites[m[K);
+[3.244s]       |                                                            [01;35m[K~^[m[K                               [32m[K~~~~~~~~~~~~~~~~~~~[m[K
+[3.244s]       |                                                             [01;35m[K|[m[K                               [32m[K|[m[K
+[3.244s]       |                                                             [01;35m[Kdouble[m[K                          [32m[Kint[m[K
+[3.244s]       |                                                            [32m[K%d[m[K
+[3.491s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:53:8:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kdouble accurate_lat[m[K’
+[3.491s]    53 | double [01;31m[Kaccurate_lat[m[K = 0.0, accurate_lon = 0.0;
+[3.491s]       |        [01;31m[K^~~~~~~~~~~~[m[K
+[3.491s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.491s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:15:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble accurate_lat[m[K’ previously defined here
+[3.491s]    17 | extern double [01;36m[Kaccurate_lat[m[K = 0.0, accurate_lon = 0.0;
+[3.491s]       |               [01;36m[K^~~~~~~~~~~~[m[K
+[3.491s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:53:28:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kdouble accurate_lon[m[K’
+[3.491s]    53 | double accurate_lat = 0.0, [01;31m[Kaccurate_lon[m[K = 0.0;
+[3.491s]       |                            [01;31m[K^~~~~~~~~~~~[m[K
+[3.492s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.492s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:17:35:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble accurate_lon[m[K’ previously defined here
+[3.492s]    17 | extern double accurate_lat = 0.0, [01;36m[Kaccurate_lon[m[K = 0.0;
+[3.492s]       |                                   [01;36m[K^~~~~~~~~~~~[m[K
+[3.492s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:54:10:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kuint32_t accurate_h_acc[m[K’
+[3.492s]    54 | uint32_t [01;31m[Kaccurate_h_acc[m[K = UINT32_MAX;
+[3.492s]       |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[3.492s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.492s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:18:17:[m[K [01;36m[Knote: [m[K‘[01m[Kuint32_t accurate_h_acc[m[K’ previously defined here
+[3.492s]    18 | extern uint32_t [01;36m[Kaccurate_h_acc[m[K = UINT32_MAX;
+[3.492s]       |                 [01;36m[K^~~~~~~~~~~~~~[m[K
+[3.492s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:55:9:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kuint8_t accurate_satellites[m[K’
+[3.492s]    55 | uint8_t [01;31m[Kaccurate_satellites[m[K = 0;
+[3.492s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.492s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.493s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:19:16:[m[K [01;36m[Knote: [m[K‘[01m[Kuint8_t accurate_satellites[m[K’ previously defined here
+[3.493s]    19 | extern uint8_t [01;36m[Kaccurate_satellites[m[K = 0;
+[3.493s]       |                [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.493s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:56:9:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kuint8_t accurate_fix_type[m[K’
+[3.493s]    56 | uint8_t [01;31m[Kaccurate_fix_type[m[K = 0;
+[3.493s]       |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.493s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.493s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:20:16:[m[K [01;36m[Knote: [m[K‘[01m[Kuint8_t accurate_fix_type[m[K’ previously defined here
+[3.493s]    20 | extern uint8_t [01;36m[Kaccurate_fix_type[m[K = 0;
+[3.493s]       |                [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.494s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:57:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kbool accurate_position_valid[m[K’
+[3.495s]    57 | bool [01;31m[Kaccurate_position_valid[m[K = false;
+[3.495s]       |      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.495s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:1[m[K:
+[3.495s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:21:13:[m[K [01;36m[Knote: [m[K‘[01m[Kbool accurate_position_valid[m[K’ previously defined here
+[3.495s]    21 | extern bool [01;36m[Kaccurate_position_valid[m[K = false;
+[3.495s]       |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.686s] In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[3.686s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:[m[K At global scope:
+[3.686s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:49:15:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble angle_diff_deg(double, double)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[3.686s]    49 | static double [01;35m[Kangle_diff_deg[m[K(double to, double from);
+[3.686s]       |               [01;35m[K^~~~~~~~~~~~~~[m[K
+[10.321s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[10.321s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[10.322s] gmake: *** [Makefile:146: all] Error 2
+[10.323s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

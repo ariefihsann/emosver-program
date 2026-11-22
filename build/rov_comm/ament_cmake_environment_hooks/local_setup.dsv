@@ -1,0 +1,4 @@
+source;share/rov_comm/environment/ament_prefix_path.sh
+source;share/rov_comm/environment/library_path.sh
+source;share/rov_comm/environment/path.sh
+source;share/rov_comm/environment/pythonpath.sh

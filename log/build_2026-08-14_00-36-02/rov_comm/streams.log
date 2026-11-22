@@ -1,0 +1,24 @@
+[0.021s] Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_comm -- -j4 -l4
+[0.087s] [  7%] Built target rov_comm__cpp
+[0.087s] [ 12%] Built target rov_comm__rosidl_generator_c
+[0.090s] [ 14%] Built target rov_comm__rs
+[0.116s] [ 25%] Built target rov_comm__rosidl_typesupport_introspection_cpp
+[0.122s] [ 25%] Built target ament_cmake_python_copy_rov_comm
+[0.123s] [ 35%] Built target rov_comm__rosidl_typesupport_fastrtps_cpp
+[0.134s] [ 46%] Built target rov_comm__rosidl_typesupport_cpp
+[0.150s] [ 57%] Built target rov_comm__rosidl_typesupport_fastrtps_c
+[0.160s] [ 67%] Built target rov_comm__rosidl_typesupport_introspection_c
+[0.160s] [ 78%] Built target rov_comm__rosidl_typesupport_c
+[0.182s] [ 78%] Built target rov_comm
+[0.206s] [ 80%] Built target rov_comm__py
+[0.232s] [ 89%] Built target rov_comm__rosidl_generator_py
+[0.264s] [ 92%] Built target rov_comm__rosidl_typesupport_introspection_c__pyext
+[0.271s] [ 98%] Built target rov_comm__rosidl_typesupport_fastrtps_c__pyext
+[0.271s] [100%] Built target rov_comm__rosidl_typesupport_c__pyext
+[0.404s] running egg_info
+[0.405s] writing rov_comm.egg-info/PKG-INFO
+[0.405s] writing dependency_links to rov_comm.egg-info/dependency_links.txt
+[0.405s] writing top-level names to rov_comm.egg-info/top_level.txt
+[0.407s] reading manifest file 'rov_comm.egg-info/SOURCES.txt'
+[0.408s] writing manifest file 'rov_comm.egg-info/SOURCES.txt'
+[0.436s] [100%] Built target ament_cmake_python_build_rov_comm_egg

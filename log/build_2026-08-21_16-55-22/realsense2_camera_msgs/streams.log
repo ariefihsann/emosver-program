@@ -1,0 +1,5 @@
+[0.064s] Invoking command in '/home/guntur/emosver_rov/build/realsense2_camera_msgs': /usr/local/bin/cmake --build /home/guntur/emosver_rov/build/realsense2_camera_msgs -- -j4 -l4
+[0.122s] [0mCMake Error: The current CMakeCache.txt directory /home/guntur/emosver_rov/build/realsense2_camera_msgs/CMakeCache.txt is different than the directory /home/emosver/emosver_rov/build/realsense2_camera_msgs where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.166s] [0mCMake Error: The source directory "/home/emosver/emosver_rov/realsense-ros/realsense2_camera_msgs" does not exist.
+[0.166s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.168s] gmake: *** [Makefile:1409: cmake_check_build_system] Error 1

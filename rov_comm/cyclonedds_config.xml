@@ -1,0 +1,10 @@
+<CycloneDDS>
+  <Domain id="any">
+    <General>
+      <Interfaces>
+        <NetworkInterface name="enp2s0"/>
+        <!-- <NetworkInterface name="wlp1s0" multicast="true" priority="10"/> -->
+      </Interfaces>
+    </General>
+  </Domain>
+</CycloneDDS>

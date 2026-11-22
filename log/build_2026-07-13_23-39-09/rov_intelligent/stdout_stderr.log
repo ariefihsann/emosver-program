@@ -1,0 +1,12 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_intelligent_node[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:813:32:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’
+  813 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::buildRCOverride(
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:766:32:[m[K [01;36m[Knote: [m[K‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’ previously defined here
+  766 | mavros_msgs::msg::OverrideRCIn [01;36m[KRovIntelligent[m[K::buildRCOverride(
+      |                                [01;36m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

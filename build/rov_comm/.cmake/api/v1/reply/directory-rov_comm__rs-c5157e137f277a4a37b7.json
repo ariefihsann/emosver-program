@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rov_comm__rs",
+		"source" : "/home/emosver/emosver_rov/build/rov_comm/rov_comm__rs"
+	}
+}

@@ -1,0 +1,28 @@
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(CommandData)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:837:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kcontroller_handler[m[K’
+  837 |     switch (msg.[01;31m[Kcontroller_handler[m[K)
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:842:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kleft_x[m[K’
+  842 |             PWM_NEUTRAL + (-msg.[01;31m[Kleft_x[m[K) * PWM_RANGE);
+      |                                 [01;31m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:846:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kleft_y[m[K’; did you mean ‘[01m[Kjoy_left_y[m[K’?
+  846 |             PWM_NEUTRAL + (msg.[01;31m[Kleft_y[m[K) * PWM_RANGE);
+      |                                [01;31m[K^~~~~~[m[K
+      |                                [32m[Kjoy_left_y[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:850:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kright_x[m[K’; did you mean ‘[01m[Kjoy_right_x[m[K’?
+  850 |             PWM_NEUTRAL + (-msg.[01;31m[Kright_x[m[K) * PWM_RANGE);
+      |                                 [01;31m[K^~~~~~~[m[K
+      |                                 [32m[Kjoy_right_x[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:854:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kright_y[m[K’; did you mean ‘[01m[Kjoy_right_y[m[K’?
+  854 |             PWM_NEUTRAL + (-msg.[01;31m[Kright_y[m[K) * PWM_RANGE);
+      |                                 [01;31m[K^~~~~~~[m[K
+      |                                 [32m[Kjoy_right_y[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:866:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kl2[m[K’
+  866 |         float l2_pressed = (1.0f - msg.[01;31m[Kl2[m[K) / 2.0f;
+      |                                        [01;31m[K^~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:867:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kr2[m[K’
+  867 |         float r2_pressed = (1.0f - msg.[01;31m[Kr2[m[K) / 2.0f;
+      |                                        [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

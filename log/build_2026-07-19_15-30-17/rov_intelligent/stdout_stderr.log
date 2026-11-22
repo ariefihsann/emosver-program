@@ -1,0 +1,40 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:53:21:[m[K [01;31m[Kerror: [m[Kjump to case label
+   53 | #define HANDLER_GCS [01;31m[K1[m[K
+      |                     [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:812:10:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KHANDLER_GCS[m[K’
+  812 |     case [01;36m[KHANDLER_GCS[m[K:
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:807:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat z_normalized[m[K’
+  807 |         float [01;36m[Kz_normalized[m[K = r2_pressed - l2_pressed; // Range: -1.0 to 1.0
+      |               [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:806:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat r2_pressed[m[K’
+  806 |         float [01;36m[Kr2_pressed[m[K = (1.0f - msg->r2) / 2.0f;
+      |               [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:805:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat l2_pressed[m[K’
+  805 |         float [01;36m[Kl2_pressed[m[K = (1.0f - msg->l2) / 2.0f;
+      |               [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:792:18:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kuint16_t pitch_pwm[m[K’
+  792 |         uint16_t [01;36m[Kpitch_pwm[m[K = static_cast<uint16_t>(
+      |                  [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:814:5:[m[K [01;31m[Kerror: [m[Kjump to case label
+  814 |     [01;31m[Kdefault[m[K:
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:807:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat z_normalized[m[K’
+  807 |         float [01;36m[Kz_normalized[m[K = r2_pressed - l2_pressed; // Range: -1.0 to 1.0
+      |               [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:806:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat r2_pressed[m[K’
+  806 |         float [01;36m[Kr2_pressed[m[K = (1.0f - msg->r2) / 2.0f;
+      |               [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:805:15:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kfloat l2_pressed[m[K’
+  805 |         float [01;36m[Kl2_pressed[m[K = (1.0f - msg->l2) / 2.0f;
+      |               [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:792:18:[m[K [01;36m[Knote: [m[K  crosses initialization of ‘[01m[Kuint16_t pitch_pwm[m[K’
+  792 |         uint16_t [01;36m[Kpitch_pwm[m[K = static_cast<uint16_t>(
+      |                  [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

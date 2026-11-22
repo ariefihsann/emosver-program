@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/main.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:9:10:[m[K [01;31m[Kfatal error: [m[Krov_comm/msg/base_command.hpp: No such file or directory
+    9 | #include [01;31m[K"rov_comm/msg/base_command.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:37:31:[m[K [01;31m[Kerror: [m[Kcannot bind non-const lvalue reference of type ‘[01m[Kint&[m[K’ to an rvalue of type ‘[01m[Kint[m[K’
+   37 |         rov_target_depth(0.5, [01;31m[K4[m[K);
+      |                               [01;31m[K^[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_strategy/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.hpp:26:48:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rov_target_depth(float, int&)[m[K’
+   26 | void rov_target_depth(float target_depth, [01;36m[Kint &step[m[K);
+      |                                           [01;36m[K~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:76: CMakeFiles/rov_strategy_node.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

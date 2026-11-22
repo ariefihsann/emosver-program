@@ -1,0 +1,338 @@
+[0.000000] (-) TimerEvent: {}
+[0.000517] (-) JobUnselected: {'identifier': 'realsense2_camera'}
+[0.000764] (-) JobUnselected: {'identifier': 'realsense2_camera_msgs'}
+[0.000922] (-) JobUnselected: {'identifier': 'realsense2_description'}
+[0.000947] (-) JobUnselected: {'identifier': 'rov_comm'}
+[0.001080] (-) JobUnselected: {'identifier': 'rov_embedded'}
+[0.001098] (-) JobUnselected: {'identifier': 'rov_strategy'}
+[0.001142] (-) JobUnselected: {'identifier': 'rov_vision'}
+[0.001181] (rov_intelligent) JobQueued: {'identifier': 'rov_intelligent', 'dependencies': OrderedDict([('rov_comm', '/home/emosver/emosver_rov/install/rov_comm')])}
+[0.001223] (rov_intelligent) JobStarted: {'identifier': 'rov_intelligent'}
+[0.011446] (rov_intelligent) JobProgress: {'identifier': 'rov_intelligent', 'progress': 'cmake'}
+[0.012031] (rov_intelligent) JobProgress: {'identifier': 'rov_intelligent', 'progress': 'build'}
+[0.012711] (rov_intelligent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/emosver/emosver_rov/build/rov_intelligent', '--', '-j4', '-l4'], 'cwd': '/home/emosver/emosver_rov/build/rov_intelligent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROV_ID', '1'), ('USER', 'emosver'), ('SSH_CLIENT', '200.12.26.102 57686 6767'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/emosver/emosver_rov/install/rov_comm/lib:/home/emosver/emosver_rov/install/realsense2_camera/lib:/home/emosver/emosver_rov/install/realsense2_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/emosver'), ('OLDPWD', '/home/emosver'), ('SSH_TTY', '/dev/pts/1'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/emosver/emosver_rov/install:/home/emosver/teknofest_2026/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'emosver'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/emosver/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:11.0'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '26'), ('AMENT_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('PWD', '/home/emosver/emosver_rov/build/rov_intelligent'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '200.12.26.102 57686 200.12.26.105 6767'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages:/home/emosver/emosver_rov/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble')]), 'shell': False}
+[0.057022] (rov_intelligent) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rov_intelligent_node\x1b[0m\n'}
+[0.076945] (rov_intelligent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o\x1b[0m\n'}
+[0.077222] (rov_intelligent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o\x1b[0m\n'}
+[0.100027] (-) TimerEvent: {}
+[0.200361] (-) TimerEvent: {}
+[0.300742] (-) TimerEvent: {}
+[0.401095] (-) TimerEvent: {}
+[0.501467] (-) TimerEvent: {}
+[0.601844] (-) TimerEvent: {}
+[0.702187] (-) TimerEvent: {}
+[0.802576] (-) TimerEvent: {}
+[0.902944] (-) TimerEvent: {}
+[1.003329] (-) TimerEvent: {}
+[1.103714] (-) TimerEvent: {}
+[1.204067] (-) TimerEvent: {}
+[1.304455] (-) TimerEvent: {}
+[1.404833] (-) TimerEvent: {}
+[1.505188] (-) TimerEvent: {}
+[1.605571] (-) TimerEvent: {}
+[1.705958] (-) TimerEvent: {}
+[1.806299] (-) TimerEvent: {}
+[1.906681] (-) TimerEvent: {}
+[2.007077] (-) TimerEvent: {}
+[2.107466] (-) TimerEvent: {}
+[2.207805] (-) TimerEvent: {}
+[2.308192] (-) TimerEvent: {}
+[2.408575] (-) TimerEvent: {}
+[2.508928] (-) TimerEvent: {}
+[2.609274] (-) TimerEvent: {}
+[2.709661] (-) TimerEvent: {}
+[2.810046] (-) TimerEvent: {}
+[2.836887] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1\x1b[m\x1b[K:\n'}
+[2.837142] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected identifier before numeric constant\n'}
+[2.837248] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.837328] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.837415] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.837488] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.837558] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.837628] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 before numeric constant\n'}
+[2.837698] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.837783] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.837853] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.837923] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.837990] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.838058] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1\x1b[m\x1b[K:\n'}
+[2.838126] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:315:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.838197] (rov_intelligent) StderrLine: {'line': b'  315 |     \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[2.838267] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[2.838339] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1\x1b[m\x1b[K:\n'}
+[2.838408] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before numeric constant\n'}
+[2.838478] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.838545] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.838613] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.838681] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.838760] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.839170] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[2.839307] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected identifier before numeric constant\n'}
+[2.839391] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.839466] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.839538] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.839634] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.839707] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.839800] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 before numeric constant\n'}
+[2.839887] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.839961] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.840033] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.840104] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.840173] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.840241] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[2.840311] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:315:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.840380] (rov_intelligent) StderrLine: {'line': b'  315 |     \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[2.840655] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[2.840770] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[2.840850] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:59:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before numeric constant\n'}
+[2.840925] (rov_intelligent) StderrLine: {'line': b'   59 | #define DISARM \x1b[01;31m\x1b[K0\x1b[m\x1b[K\n'}
+[2.840995] (rov_intelligent) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.841067] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:318:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin expansion of macro \xe2\x80\x98\x1b[01m\x1b[KDISARM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.841154] (rov_intelligent) StderrLine: {'line': b'  318 |         \x1b[01;36m\x1b[KDISARM\x1b[m\x1b[K = 2,  // disarm pixhawk\n'}
+[2.841226] (rov_intelligent) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.841298] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1\x1b[m\x1b[K:\n'}
+[2.841370] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:320:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KTimeoutBehavior\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[2.841450] (rov_intelligent) StderrLine: {'line': b'  320 |     static constexpr \x1b[01;31m\x1b[KTimeoutBehavior\x1b[m\x1b[K TIMEOUT_BEHAVIOR = TimeoutBehavior::HOLD;\n'}
+[2.841523] (rov_intelligent) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.842497] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[2.842668] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:320:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KTimeoutBehavior\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[2.842786] (rov_intelligent) StderrLine: {'line': b'  320 |     static constexpr \x1b[01;31m\x1b[KTimeoutBehavior\x1b[m\x1b[K TIMEOUT_BEHAVIOR = TimeoutBehavior::HOLD;\n'}
+[2.842868] (rov_intelligent) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.910176] (-) TimerEvent: {}
+[3.010570] (-) TimerEvent: {}
+[3.067263] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:359:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member \xe2\x80\x98\x1b[01m\x1b[Kdata_mutex_\x1b[m\x1b[K\xe2\x80\x99 cannot be declared \xe2\x80\x98\x1b[01m\x1b[Kmutable\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.067492] (rov_intelligent) StderrLine: {'line': b'  359 |     \x1b[01;31m\x1b[Kmutable\x1b[m\x1b[K std::mutex data_mutex_;\n'}
+[3.067583] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.067660] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:360:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member \xe2\x80\x98\x1b[01m\x1b[Krs_mutex_\x1b[m\x1b[K\xe2\x80\x99 cannot be declared \xe2\x80\x98\x1b[01m\x1b[Kmutable\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.067750] (rov_intelligent) StderrLine: {'line': b'  360 |     \x1b[01;31m\x1b[Kmutable\x1b[m\x1b[K std::mutex rs_mutex_;\n'}
+[3.067829] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.068314] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:395:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member function \xe2\x80\x98\x1b[01m\x1b[Kconst char* modeToStr(RovMode)\x1b[m\x1b[K\xe2\x80\x99 cannot have cv-qualifier\n'}
+[3.068466] (rov_intelligent) StderrLine: {'line': b'  395 |     const char *modeToStr(RovMode m) \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K;\n'}
+[3.068565] (rov_intelligent) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[3.070985] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:359:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member \xe2\x80\x98\x1b[01m\x1b[Kdata_mutex_\x1b[m\x1b[K\xe2\x80\x99 cannot be declared \xe2\x80\x98\x1b[01m\x1b[Kmutable\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.071209] (rov_intelligent) StderrLine: {'line': b'  359 |     \x1b[01;31m\x1b[Kmutable\x1b[m\x1b[K std::mutex data_mutex_;\n'}
+[3.071303] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.071384] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:360:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member \xe2\x80\x98\x1b[01m\x1b[Krs_mutex_\x1b[m\x1b[K\xe2\x80\x99 cannot be declared \xe2\x80\x98\x1b[01m\x1b[Kmutable\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.071460] (rov_intelligent) StderrLine: {'line': b'  360 |     \x1b[01;31m\x1b[Kmutable\x1b[m\x1b[K std::mutex rs_mutex_;\n'}
+[3.071533] (rov_intelligent) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.071702] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:452:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected declaration before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[3.071862] (rov_intelligent) StderrLine: {'line': b'  452 | \x1b[01;31m\x1b[K}\x1b[m\x1b[K;\n'}
+[3.071957] (rov_intelligent) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.072091] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:395:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Knon-member function \xe2\x80\x98\x1b[01m\x1b[Kconst char* modeToStr(RovMode)\x1b[m\x1b[K\xe2\x80\x99 cannot have cv-qualifier\n'}
+[3.072192] (rov_intelligent) StderrLine: {'line': b'  395 |     const char *modeToStr(RovMode m) \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K;\n'}
+[3.072272] (rov_intelligent) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[3.075189] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:452:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected declaration before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[3.075412] (rov_intelligent) StderrLine: {'line': b'  452 | \x1b[01;31m\x1b[K}\x1b[m\x1b[K;\n'}
+[3.075504] (rov_intelligent) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.078322] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:47:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initQoS()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.078939] (rov_intelligent) StderrLine: {'line': b'   47 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initQoS()\n'}
+[3.079495] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.079710] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:47:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initQoS()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.079817] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.079901] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.079985] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.080064] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.080159] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:74:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initSubscription()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.080239] (rov_intelligent) StderrLine: {'line': b'   74 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initSubscription()\n'}
+[3.080325] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.080402] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:74:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initSubscription()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.080480] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.080555] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.080629] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.080702] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.080795] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:116:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initRealsenseSubscription()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.080874] (rov_intelligent) StderrLine: {'line': b'  116 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initRealsenseSubscription()\n'}
+[3.080959] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.081031] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:116:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initRealsenseSubscription()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.081103] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.081174] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.081247] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.081321] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.081393] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:151:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::quaternionToEuler(double, double, double, double, float&, float&, float&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.081466] (rov_intelligent) StderrLine: {'line': b'  151 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::quaternionToEuler(\n'}
+[3.081538] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.081610] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:151:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::quaternionToEuler(double, double, double, double, float&, float&, float&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.081689] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.081778] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.081856] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.081930] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.082002] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:175:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initPublisher()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.082078] (rov_intelligent) StderrLine: {'line': b'  175 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initPublisher()\n'}
+[3.082152] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.082223] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:175:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initPublisher()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.082297] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.082368] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.082447] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.082518] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.082588] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:205:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initClient()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.082660] (rov_intelligent) StderrLine: {'line': b'  205 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initClient()\n'}
+[3.082738] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.082818] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:205:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initClient()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.082892] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.082975] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.083049] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.083128] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.083201] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:226:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initTimers()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.083274] (rov_intelligent) StderrLine: {'line': b'  226 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::initTimers()\n'}
+[3.083346] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.083418] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:226:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::initTimers()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.083492] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.083562] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.083634] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.083708] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.083790] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:255:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.083865] (rov_intelligent) StderrLine: {'line': b'  255 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::callbackCommand(const rov_comm::msg::BaseCommand::SharedPtr msg)\n'}
+[3.083939] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.084012] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:255:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.084092] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.084167] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.084240] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.084312] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.084385] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:359:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::MainLoop()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.084460] (rov_intelligent) StderrLine: {'line': b'  359 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::MainLoop()\n'}
+[3.084531] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.084602] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:359:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::MainLoop()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.084675] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.084755] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.084836] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.084911] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.084984] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:380:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::applyCommand()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.085058] (rov_intelligent) StderrLine: {'line': b'  380 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::applyCommand()\n'}
+[3.085131] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.085204] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:380:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::applyCommand()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.085276] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.085348] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.085419] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.085491] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.085562] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:418:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::fullAutonomus()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.085643] (rov_intelligent) StderrLine: {'line': b'  418 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::fullAutonomus()\n'}
+[3.085728] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.085808] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:418:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::fullAutonomus()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.085891] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.085966] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.086038] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.086110] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.086182] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:491:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onPublishTelemetry()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.086255] (rov_intelligent) StderrLine: {'line': b'  491 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::onPublishTelemetry()\n'}
+[3.086327] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.086399] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:491:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onPublishTelemetry()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.086472] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.086547] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.086619] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.086690] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.086772] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:554:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onWatchdog()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.086851] (rov_intelligent) StderrLine: {'line': b'  554 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::onWatchdog()\n'}
+[3.086922] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.086994] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:554:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onWatchdog()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.087068] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.087141] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.087221] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.087294] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.087366] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:601:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::applyTimeoutBehavior()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.087439] (rov_intelligent) StderrLine: {'line': b'  601 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::applyTimeoutBehavior()\n'}
+[3.087511] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.087584] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:601:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::applyTimeoutBehavior()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.087657] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.087735] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.087818] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.087892] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.087963] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:661:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onStatsLog()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.088037] (rov_intelligent) StderrLine: {'line': b'  661 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::onStatsLog()\n'}
+[3.088111] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.088183] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:661:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::onStatsLog()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.088258] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.088329] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.088404] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.088476] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.088548] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:699:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::enterSafeMode()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.088636] (rov_intelligent) StderrLine: {'line': b'  699 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::enterSafeMode()\n'}
+[3.088707] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.088796] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:699:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::enterSafeMode()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.088875] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.088949] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.089023] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.089095] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.089168] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:708:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::fillTelemetryMsg(rov_comm::msg::RovTelemetry&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.089244] (rov_intelligent) StderrLine: {'line': b'  708 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::fillTelemetryMsg(rov_comm::msg::RovTelemetry &msg)\n'}
+[3.089316] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.089386] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:708:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::fillTelemetryMsg(rov_comm::msg::RovTelemetry&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.089464] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.089538] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.089611] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.089681] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.089763] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:767:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kconst char* RovIntelligent::modeToStr(RovMode) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.089840] (rov_intelligent) StderrLine: {'line': b'  767 | const char *\x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::modeToStr(RovMode m) const\n'}
+[3.089912] (rov_intelligent) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.089986] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:767:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kconst char* RovIntelligent::modeToStr(RovMode) const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.090060] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.090131] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.090204] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.090276] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.090346] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:794:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::call_arming_service(bool, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.090425] (rov_intelligent) StderrLine: {'line': b'  794 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::call_arming_service(bool arm, int target)\n'}
+[3.090499] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.090570] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:794:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::call_arming_service(bool, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.090643] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.090953] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.091044] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.091116] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.091187] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:838:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::call_set_mode_service(const string&, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.091260] (rov_intelligent) StderrLine: {'line': b'  838 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::call_set_mode_service(const std::string &mode, int target)\n'}
+[3.091333] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.091405] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:838:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::call_set_mode_service(const string&, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.091491] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.091567] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.091647] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.091727] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.091809] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:908:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(const CommandData&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.091886] (rov_intelligent) StderrLine: {'line': b'  908 | mavros_msgs::msg::OverrideRCIn \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::buildRCOverride(\n'}
+[3.091961] (rov_intelligent) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.092035] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:908:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(const CommandData&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.092114] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.092191] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.092264] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.092338] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.092412] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:993:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph1_neutral_msg()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.092486] (rov_intelligent) StderrLine: {'line': b'  993 | mavros_msgs::msg::OverrideRCIn \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::ph1_neutral_msg()\n'}
+[3.092558] (rov_intelligent) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.092632] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:993:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph1_neutral_msg()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.092706] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.092792] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.092868] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.092940] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.093012] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1001:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph2_neutral_msg()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.093084] (rov_intelligent) StderrLine: {'line': b' 1001 | mavros_msgs::msg::OverrideRCIn \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::ph2_neutral_msg()\n'}
+[3.093155] (rov_intelligent) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.093228] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1001:32:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph2_neutral_msg()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.093301] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.093372] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.093444] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.093516] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.093587] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1063:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::publishControl(const CommandData&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.093667] (rov_intelligent) StderrLine: {'line': b' 1063 | void \x1b[01;31m\x1b[KRovIntelligent\x1b[m\x1b[K::publishControl(const CommandData &cmd)\n'}
+[3.093745] (rov_intelligent) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.093822] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1063:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kno functions named \xe2\x80\x98\x1b[01m\x1b[Kvoid RovIntelligent::publishControl(const CommandData&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.093896] (rov_intelligent) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1\x1b[m\x1b[K:\n'}
+[3.093968] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:263:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass RovIntelligent\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[3.094051] (rov_intelligent) StderrLine: {'line': b'  263 | class \x1b[01;36m\x1b[KRovIntelligent\x1b[m\x1b[K : public rclcpp::Node\n'}
+[3.094123] (rov_intelligent) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.110718] (-) TimerEvent: {}
+[3.211117] (-) TimerEvent: {}
+[3.311491] (-) TimerEvent: {}
+[3.411804] (-) TimerEvent: {}
+[3.512179] (-) TimerEvent: {}
+[3.521869] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:411:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid quaternionToEuler(double, double, double, double, float&, float&, float&)\x1b[m\x1b[K\xe2\x80\x99 declared \xe2\x80\x98\x1b[01m\x1b[Kstatic\x1b[m\x1b[K\xe2\x80\x99 but never defined [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.522139] (rov_intelligent) StderrLine: {'line': b'  411 |     static void \x1b[01;35m\x1b[KquaternionToEuler\x1b[m\x1b[K(\n'}
+[3.522242] (rov_intelligent) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.535693] (rov_intelligent) StderrLine: {'line': b'\x1b[01m\x1b[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:411:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid quaternionToEuler(double, double, double, double, float&, float&, float&)\x1b[m\x1b[K\xe2\x80\x99 declared \xe2\x80\x98\x1b[01m\x1b[Kstatic\x1b[m\x1b[K\xe2\x80\x99 but never defined [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.536010] (rov_intelligent) StderrLine: {'line': b'  411 |     static void \x1b[01;35m\x1b[KquaternionToEuler\x1b[m\x1b[K(\n'}
+[3.536112] (rov_intelligent) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.599266] (rov_intelligent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1\n'}
+[3.599483] (rov_intelligent) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[3.612294] (-) TimerEvent: {}
+[3.619102] (rov_intelligent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:76: CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o] Error 1\n'}
+[3.619330] (rov_intelligent) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2\n'}
+[3.619524] (rov_intelligent) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.621571] (rov_intelligent) CommandEnded: {'returncode': 2}
+[3.633744] (rov_intelligent) JobEnded: {'identifier': 'rov_intelligent', 'rc': 2}
+[3.644385] (-) EventReactorShutdown: {}

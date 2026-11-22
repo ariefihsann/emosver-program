@@ -1,0 +1,16 @@
+/home/emosver/emosver_rov/install/rov_strategy/lib/rov_strategy/rov_strategy_node
+/home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/package_run_dependencies/rov_strategy
+/home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/parent_prefix_path/rov_strategy
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.sh
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/ament_prefix_path.dsv
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.sh
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/environment/path.dsv
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.bash
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.sh
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.zsh
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/local_setup.dsv
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.dsv
+/home/emosver/emosver_rov/install/rov_strategy/share/ament_index/resource_index/packages/rov_strategy
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig.cmake
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/cmake/rov_strategyConfig-version.cmake
+/home/emosver/emosver_rov/install/rov_strategy/share/rov_strategy/package.xml

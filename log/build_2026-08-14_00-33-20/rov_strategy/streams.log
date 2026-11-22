@@ -1,0 +1,40 @@
+[0.022s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.108s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[2.649s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:40:[m[K [01;31m[Kerror: [m[K‘[01m[KGPSRAW[m[K’ is not a member of ‘[01m[Kmavros_msgs::msg[m[K’
+[2.649s]    19 | rclcpp::Subscription<mavros_msgs::msg::[01;31m[KGPSRAW[m[K>::SharedPtr gps_raw_sub;
+[2.649s]       |                                        [01;31m[K^~~~~~[m[K
+[2.649s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:46:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.649s]    19 | rclcpp::Subscription<mavros_msgs::msg::GPSRAW[01;31m[K>[m[K::SharedPtr gps_raw_sub;
+[2.649s]       |                                              [01;31m[K^[m[K
+[2.649s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:46:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[2.649s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:46:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[2.650s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:46:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[2.650s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:19:59:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Kgps_raw_sub[m[K’
+[2.650s]    19 | rclcpp::Subscription<mavros_msgs::msg::GPSRAW>::SharedPtr [01;31m[Kgps_raw_sub[m[K;
+[2.650s]       |                                                           [01;31m[K^~~~~~~~~~~[m[K
+[2.665s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[2.665s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:113:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgps_raw_sub[m[K’ was not declared in this scope
+[2.665s]   113 |     [01;31m[Kgps_raw_sub[m[K =
+[2.666s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.666s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:114:51:[m[K [01;31m[Kerror: [m[K‘[01m[KGPSRAW[m[K’ is not a member of ‘[01m[Kmavros_msgs::msg[m[K’
+[2.666s]   114 |     g_node->create_subscription<mavros_msgs::msg::[01;31m[KGPSRAW[m[K>(
+[2.666s]       |                                                   [01;31m[K^~~~~~[m[K
+[2.666s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:117:36:[m[K [01;31m[Kerror: [m[K‘[01m[KGPSRAW[m[K’ in namespace ‘[01m[Kmavros_msgs::msg[m[K’ does not name a type
+[2.666s]   117 |         [](const mavros_msgs::msg::[01;31m[KGPSRAW[m[K::SharedPtr msg)
+[2.666s]       |                                    [01;31m[K^~~~~~[m[K
+[2.666s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In lambda function:
+[2.666s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:158:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[2.666s]   158 |         })[01;31m[K;[m[K
+[2.667s]       |           [01;31m[K^[m[K
+[2.667s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[2.667s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:158:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[2.667s]   158 |         })[01;31m[K;[m[K
+[2.667s]       |           [01;31m[K^[m[K
+[2.667s]       |           [32m[K)[m[K
+[2.667s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:114:58:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[2.667s]   114 |     g_node->create_subscription<mavros_msgs::msg::GPSRAW>[01;36m[K([m[K
+[2.667s]       |                                                          [01;36m[K^[m[K
+[7.690s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[7.690s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[7.691s] gmake: *** [Makefile:146: all] Error 2
+[7.692s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

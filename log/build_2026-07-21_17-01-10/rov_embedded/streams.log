@@ -1,0 +1,18 @@
+[0.014s] Invoking command in '/home/emosver/emosver_rov/build/rov_embedded': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.056s] [35m[1mConsolidate compiler generated dependencies of target rov_embedded_node[0m
+[0.102s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_embedded_node.dir/src/embedded.cpp.o[0m
+[0.108s] [ 66%] [32mBuilding CXX object CMakeFiles/rov_embedded_node.dir/src/main.cpp.o[0m
+[0.120s] [01m[K/home/emosver/emosver_rov/rov_embedded/src/main.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krov_embedded/embedded.hpp: No such file or directory
+[0.121s]     1 | #include [01;31m[K"rov_embedded/embedded.hpp"[m[K
+[0.121s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.121s] compilation terminated.
+[0.122s] gmake[2]: *** [CMakeFiles/rov_embedded_node.dir/build.make:76: CMakeFiles/rov_embedded_node.dir/src/main.cpp.o] Error 1
+[0.123s] gmake[2]: *** Waiting for unfinished jobs....
+[0.124s] [01m[K/home/emosver/emosver_rov/rov_embedded/src/embedded.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Krov_embedded/embedded.hpp: No such file or directory
+[0.124s]     1 | #include [01;31m[K"rov_embedded/embedded.hpp"[m[K
+[0.127s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.127s] compilation terminated.
+[0.132s] gmake[2]: *** [CMakeFiles/rov_embedded_node.dir/build.make:90: CMakeFiles/rov_embedded_node.dir/src/embedded.cpp.o] Error 1
+[0.132s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_embedded_node.dir/all] Error 2
+[0.132s] gmake: *** [Makefile:146: all] Error 2
+[0.135s] Invoked command in '/home/emosver/emosver_rov/build/rov_embedded' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_embedded -- -j4 -l4

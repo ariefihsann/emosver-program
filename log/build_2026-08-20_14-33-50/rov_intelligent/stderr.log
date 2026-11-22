@@ -1,0 +1,283 @@
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected identifier before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected identifier before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:751:5:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+  751 |     [01;36m[K{[m[K
+      |     [01;36m[K^[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:751:5:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+  751 |     [01;36m[K{[m[K
+      |     [01;36m[K^[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:495:16:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before numeric constant
+  495 | #define DISARM [01;31m[K0[m[K
+      |                [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:754:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KDISARM[m[K’
+  754 |         [01;36m[KDISARM[m[K = 2,  // disarm pixhawk
+      |         [01;36m[K^~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:756:22:[m[K [01;31m[Kerror: [m[K‘[01m[KTimeoutBehavior[m[K’ does not name a type
+  756 |     static constexpr [01;31m[KTimeoutBehavior[m[K TIMEOUT_BEHAVIOR = TimeoutBehavior::HOLD;
+      |                      [01;31m[K^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:756:22:[m[K [01;31m[Kerror: [m[K‘[01m[KTimeoutBehavior[m[K’ does not name a type
+  756 |     static constexpr [01;31m[KTimeoutBehavior[m[K TIMEOUT_BEHAVIOR = TimeoutBehavior::HOLD;
+      |                      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:795:5:[m[K [01;31m[Kerror: [m[Knon-member ‘[01m[Kdata_mutex_[m[K’ cannot be declared ‘[01m[Kmutable[m[K’
+  795 |     [01;31m[Kmutable[m[K std::mutex data_mutex_;
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:795:5:[m[K [01;31m[Kerror: [m[Knon-member ‘[01m[Kdata_mutex_[m[K’ cannot be declared ‘[01m[Kmutable[m[K’
+  795 |     [01;31m[Kmutable[m[K std::mutex data_mutex_;
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:796:5:[m[K [01;31m[Kerror: [m[Knon-member ‘[01m[Krs_mutex_[m[K’ cannot be declared ‘[01m[Kmutable[m[K’
+  796 |     [01;31m[Kmutable[m[K std::mutex rs_mutex_;
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:796:5:[m[K [01;31m[Kerror: [m[Knon-member ‘[01m[Krs_mutex_[m[K’ cannot be declared ‘[01m[Kmutable[m[K’
+  796 |     [01;31m[Kmutable[m[K std::mutex rs_mutex_;
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:831:38:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kconst char* modeToStr(RovMode)[m[K’ cannot have cv-qualifier
+  831 |     const char *modeToStr(RovMode m) [01;31m[Kconst[m[K;
+      |                                      [01;31m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:831:38:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kconst char* modeToStr(RovMode)[m[K’ cannot have cv-qualifier
+  831 |     const char *modeToStr(RovMode m) [01;31m[Kconst[m[K;
+      |                                      [01;31m[K^~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:888:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  888 | [01;31m[K}[m[K;
+      | [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:888:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  888 | [01;31m[K}[m[K;
+      | [01;31m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1226:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initQoS()[m[K’
+ 1226 | void [01;31m[KRovIntelligent[m[K::initQoS()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1226:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initQoS()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1253:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initSubscription()[m[K’
+ 1253 | void [01;31m[KRovIntelligent[m[K::initSubscription()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1253:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initSubscription()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1295:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initRealsenseSubscription()[m[K’
+ 1295 | void [01;31m[KRovIntelligent[m[K::initRealsenseSubscription()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1295:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initRealsenseSubscription()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1330:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::quaternionToEuler(double, double, double, double, float&, float&, float&)[m[K’
+ 1330 | void [01;31m[KRovIntelligent[m[K::quaternionToEuler(
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1330:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::quaternionToEuler(double, double, double, double, float&, float&, float&)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1354:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initPublisher()[m[K’
+ 1354 | void [01;31m[KRovIntelligent[m[K::initPublisher()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1354:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initPublisher()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1384:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initClient()[m[K’
+ 1384 | void [01;31m[KRovIntelligent[m[K::initClient()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1384:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initClient()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1405:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::initTimers()[m[K’
+ 1405 | void [01;31m[KRovIntelligent[m[K::initTimers()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1405:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::initTimers()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1434:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’
+ 1434 | void [01;31m[KRovIntelligent[m[K::callbackCommand(const rov_comm::msg::BaseCommand::SharedPtr msg)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1434:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1538:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::MainLoop()[m[K’
+ 1538 | void [01;31m[KRovIntelligent[m[K::MainLoop()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1538:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::MainLoop()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1559:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::applyCommand()[m[K’
+ 1559 | void [01;31m[KRovIntelligent[m[K::applyCommand()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1559:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::applyCommand()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1597:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::fullAutonomus()[m[K’
+ 1597 | void [01;31m[KRovIntelligent[m[K::fullAutonomus()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1597:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::fullAutonomus()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1670:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::onPublishTelemetry()[m[K’
+ 1670 | void [01;31m[KRovIntelligent[m[K::onPublishTelemetry()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1670:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::onPublishTelemetry()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1733:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::onWatchdog()[m[K’
+ 1733 | void [01;31m[KRovIntelligent[m[K::onWatchdog()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1733:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::onWatchdog()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1780:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::applyTimeoutBehavior()[m[K’
+ 1780 | void [01;31m[KRovIntelligent[m[K::applyTimeoutBehavior()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1780:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::applyTimeoutBehavior()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1844:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::onStatsLog()[m[K’
+ 1844 | void [01;31m[KRovIntelligent[m[K::onStatsLog()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1844:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::onStatsLog()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1882:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::enterSafeMode()[m[K’
+ 1882 | void [01;31m[KRovIntelligent[m[K::enterSafeMode()
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1882:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::enterSafeMode()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1891:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::fillTelemetryMsg(rov_comm::msg::RovTelemetry&)[m[K’
+ 1891 | void [01;31m[KRovIntelligent[m[K::fillTelemetryMsg(rov_comm::msg::RovTelemetry &msg)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1891:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::fillTelemetryMsg(rov_comm::msg::RovTelemetry&)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1950:13:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kconst char* RovIntelligent::modeToStr(RovMode) const[m[K’
+ 1950 | const char *[01;31m[KRovIntelligent[m[K::modeToStr(RovMode m) const
+      |             [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1950:13:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kconst char* RovIntelligent::modeToStr(RovMode) const[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1977:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::call_arming_service(bool, int)[m[K’
+ 1977 | void [01;31m[KRovIntelligent[m[K::call_arming_service(bool arm, int target)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1977:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::call_arming_service(bool, int)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2021:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::call_set_mode_service(const string&, int)[m[K’
+ 2021 | void [01;31m[KRovIntelligent[m[K::call_set_mode_service(const std::string &mode, int target)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2021:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::call_set_mode_service(const string&, int)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2091:32:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(const CommandData&)[m[K’
+ 2091 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::buildRCOverride(
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2091:32:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(const CommandData&)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2176:32:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph1_neutral_msg()[m[K’
+ 2176 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::ph1_neutral_msg()
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2176:32:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph1_neutral_msg()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2184:32:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph2_neutral_msg()[m[K’
+ 2184 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::ph2_neutral_msg()
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2184:32:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::ph2_neutral_msg()[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2246:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid RovIntelligent::publishControl(const CommandData&)[m[K’
+ 2246 | void [01;31m[KRovIntelligent[m[K::publishControl(const CommandData &cmd)
+      |      [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:2246:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid RovIntelligent::publishControl(const CommandData&)[m[K’
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1180[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:699:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass RovIntelligent[m[K’ defined here
+  699 | class [01;36m[KRovIntelligent[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:847:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid quaternionToEuler(double, double, double, double, float&, float&, float&)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  847 |     static void [01;35m[KquaternionToEuler[m[K(
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:847:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid quaternionToEuler(double, double, double, double, float&, float&, float&)[m[K’ declared ‘[01m[Kstatic[m[K’ but never defined [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+  847 |     static void [01;35m[KquaternionToEuler[m[K(
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:76: CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

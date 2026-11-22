@@ -1,0 +1,4 @@
+/home/emosver/emosver_rov/build/rov_comm/rosidl_adapter/rov_comm:msg/RovTelemetry.idl
+/home/emosver/emosver_rov/build/rov_comm/rosidl_adapter/rov_comm:msg/BaseCommand.idl
+/home/emosver/emosver_rov/build/rov_comm/rosidl_adapter/rov_comm:msg/EmbeddedData.idl
+/home/emosver/emosver_rov/build/rov_comm/rosidl_adapter/rov_comm:msg/VisionData.idl

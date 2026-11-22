@@ -1,0 +1,10 @@
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::fullAutonomus()[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:360:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kauto_state_[m[K’ was not declared in this scope
+  360 |         [01;31m[Kauto_state_[m[K = AutoState::INIT;
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:360:23:[m[K [01;31m[Kerror: [m[K‘[01m[KAutoState[m[K’ has not been declared
+  360 |         auto_state_ = [01;31m[KAutoState[m[K::INIT;
+      |                       [01;31m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

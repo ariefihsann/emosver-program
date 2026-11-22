@@ -1,0 +1,339 @@
+[0.013s] Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/emosver/emosver_rov/rov_comm -DCMAKE_INSTALL_PREFIX=/home/emosver/emosver_rov/install/rov_comm
+[0.073s] -- The C compiler identification is GNU 11.4.0
+[0.136s] -- The CXX compiler identification is GNU 11.4.0
+[0.144s] -- Detecting C compiler ABI info
+[0.214s] -- Detecting C compiler ABI info - done
+[0.223s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.223s] -- Detecting C compile features
+[0.223s] -- Detecting C compile features - done
+[0.227s] -- Detecting CXX compiler ABI info
+[0.307s] -- Detecting CXX compiler ABI info - done
+[0.316s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.316s] -- Detecting CXX compile features
+[0.316s] -- Detecting CXX compile features - done
+[0.319s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.478s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.572s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.632s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.639s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.651s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.670s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.693s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.759s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.762s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.789s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.800s] -- Looking for pthread.h
+[0.874s] -- Looking for pthread.h - found
+[0.874s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.954s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.955s] -- Found Threads: TRUE  
+[1.027s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.316s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.668s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.804s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.825s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.827s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.855s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.855s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.856s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.856s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.876s] -- Found PythonExtra: .so  
+[2.003s] -- Configuring done
+[2.045s] -- Generating done
+[2.059s] -- Build files have been written to: /home/emosver/emosver_rov/build/rov_comm
+[2.069s] Invoked command in '/home/emosver/emosver_rov/build/rov_comm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/emosver/emosver_rov/rov_comm -DCMAKE_INSTALL_PREFIX=/home/emosver/emosver_rov/install/rov_comm
+[2.070s] Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_comm -- -j4 -l4
+[2.121s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.144s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.151s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.154s] [  5%] Built target ament_cmake_python_copy_rov_comm
+[2.474s] running egg_info
+[2.475s] creating rov_comm.egg-info
+[2.475s] writing rov_comm.egg-info/PKG-INFO
+[2.475s] writing dependency_links to rov_comm.egg-info/dependency_links.txt
+[2.476s] writing top-level names to rov_comm.egg-info/top_level.txt
+[2.478s] writing manifest file 'rov_comm.egg-info/SOURCES.txt'
+[2.481s] reading manifest file 'rov_comm.egg-info/SOURCES.txt'
+[2.481s] writing manifest file 'rov_comm.egg-info/SOURCES.txt'
+[2.517s] [  5%] Built target ament_cmake_python_build_rov_comm_egg
+[2.979s] [  5%] Built target rov_comm__rs
+[3.123s] [  7%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_c.dir/rosidl_generator_c/rov_comm/msg/detail/rov_telemetry__functions.c.o[0m
+[3.129s] [ 10%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_c.dir/rosidl_generator_c/rov_comm/msg/detail/embedded_data__functions.c.o[0m
+[3.129s] [ 10%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_c.dir/rosidl_generator_c/rov_comm/msg/detail/base_command__functions.c.o[0m
+[3.193s] [ 12%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_c.dir/rosidl_generator_c/rov_comm/msg/detail/vision_data__functions.c.o[0m
+[3.206s] [ 12%] Built target rov_comm__cpp
+[3.218s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.218s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.220s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.255s] [ 19%] [32m[1mLinking C shared library librov_comm__rosidl_generator_c.so[0m
+[3.311s] [ 19%] Built target rov_comm__rosidl_generator_c
+[3.322s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.090s] [ 23%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rov_comm/msg/rov_telemetry__type_support.cpp.o[0m
+[4.226s] [ 25%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rov_comm/msg/detail/rov_telemetry__type_support.cpp.o[0m
+[4.282s] [ 26%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rov_comm/msg/detail/dds_fastrtps/rov_telemetry__type_support.cpp.o[0m
+[4.398s] [ 28%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rov_comm/msg/detail/rov_telemetry__type_support_c.cpp.o[0m
+[4.484s] [ 30%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rov_comm/msg/base_command__type_support.cpp.o[0m
+[4.791s] [ 32%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rov_comm/msg/detail/base_command__type_support.cpp.o[0m
+[4.880s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rov_comm/msg/embedded_data__type_support.cpp.o[0m
+[4.885s] [ 35%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rov_comm/msg/detail/dds_fastrtps/base_command__type_support.cpp.o[0m
+[4.941s] [ 37%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rov_comm/msg/detail/base_command__type_support_c.cpp.o[0m
+[5.274s] [ 39%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rov_comm/msg/vision_data__type_support.cpp.o[0m
+[5.378s] [ 41%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rov_comm/msg/detail/embedded_data__type_support.cpp.o[0m
+[5.515s] [ 42%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rov_comm/msg/detail/embedded_data__type_support_c.cpp.o[0m
+[5.567s] [ 44%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rov_comm/msg/detail/dds_fastrtps/embedded_data__type_support.cpp.o[0m
+[5.756s] [ 46%] [32m[1mLinking CXX shared library librov_comm__rosidl_typesupport_cpp.so[0m
+[5.821s] [ 46%] Built target rov_comm__rosidl_typesupport_cpp
+[5.833s] [ 48%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rov_comm/msg/detail/dds_fastrtps/vision_data__type_support.cpp.o[0m
+[6.057s] [ 50%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rov_comm/msg/detail/vision_data__type_support.cpp.o[0m
+[6.145s] [ 51%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rov_comm/msg/detail/vision_data__type_support_c.cpp.o[0m
+[6.230s] [ 53%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.444s] [ 55%] [32m[1mLinking CXX shared library librov_comm__rosidl_typesupport_fastrtps_cpp.so[0m
+[6.569s] [ 55%] Built target rov_comm__rosidl_typesupport_fastrtps_cpp
+[6.585s] [ 57%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.653s] [ 58%] [32m[1mLinking CXX shared library librov_comm__rosidl_typesupport_introspection_cpp.so[0m
+[6.695s] [ 60%] [32m[1mLinking CXX shared library librov_comm__rosidl_typesupport_fastrtps_c.so[0m
+[6.759s] [ 60%] Built target rov_comm__rosidl_typesupport_introspection_cpp
+[6.819s] [ 60%] Built target rov_comm__rosidl_typesupport_fastrtps_c
+[7.126s] [ 64%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rov_comm/msg/detail/base_command__type_support.c.o[0m
+[7.126s] [ 66%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rov_comm/msg/detail/rov_telemetry__type_support.c.o[0m
+[7.126s] [ 66%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rov_comm/msg/detail/embedded_data__type_support.c.o[0m
+[7.168s] [ 67%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rov_comm/msg/detail/vision_data__type_support.c.o[0m
+[7.203s] [ 69%] [32m[1mLinking C shared library librov_comm__rosidl_typesupport_introspection_c.so[0m
+[7.235s] [ 69%] Built target rov_comm__rosidl_typesupport_introspection_c
+[7.330s] [ 76%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_c.dir/rosidl_typesupport_c/rov_comm/msg/rov_telemetry__type_support.cpp.o[0m
+[7.330s] [ 76%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_c.dir/rosidl_typesupport_c/rov_comm/msg/embedded_data__type_support.cpp.o[0m
+[7.330s] [ 76%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_c.dir/rosidl_typesupport_c/rov_comm/msg/vision_data__type_support.cpp.o[0m
+[7.330s] [ 76%] [32mBuilding CXX object CMakeFiles/rov_comm__rosidl_typesupport_c.dir/rosidl_typesupport_c/rov_comm/msg/base_command__type_support.cpp.o[0m
+[7.362s] [ 78%] [32m[1mLinking CXX shared library librov_comm__rosidl_typesupport_c.so[0m
+[7.399s] [ 78%] Built target rov_comm__rosidl_typesupport_c
+[7.418s] [ 78%] Built target rov_comm
+[7.436s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.662s] [ 80%] Built target rov_comm__py
+[8.686s] [ 83%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_py.dir/rosidl_generator_py/rov_comm/msg/_base_command_s.c.o[0m
+[8.686s] [ 83%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_py.dir/rosidl_generator_py/rov_comm/msg/_rov_telemetry_s.c.o[0m
+[8.686s] [ 85%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_py.dir/rosidl_generator_py/rov_comm/msg/_vision_data_s.c.o[0m
+[8.687s] [ 87%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_generator_py.dir/rosidl_generator_py/rov_comm/msg/_embedded_data_s.c.o[0m
+[8.869s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/rov_comm/librov_comm__rosidl_generator_py.so[0m
+[8.914s] [ 89%] Built target rov_comm__rosidl_generator_py
+[8.937s] [ 92%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rov_comm/_rov_comm_s.ep.rosidl_typesupport_c.c.o[0m
+[8.937s] [ 94%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rov_comm/_rov_comm_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.937s] [ 92%] [32mBuilding C object CMakeFiles/rov_comm__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rov_comm/_rov_comm_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[9.061s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.061s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.061s] [100%] [32m[1mLinking C shared library rosidl_generator_py/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[9.109s] [100%] Built target rov_comm__rosidl_typesupport_introspection_c__pyext
+[9.109s] [100%] Built target rov_comm__rosidl_typesupport_c__pyext
+[9.109s] [100%] Built target rov_comm__rosidl_typesupport_fastrtps_c__pyext
+[9.121s] Invoked command in '/home/emosver/emosver_rov/build/rov_comm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_comm -- -j4 -l4
+[9.123s] Invoking command in '/home/emosver/emosver_rov/build/rov_comm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_comm
+[9.131s] -- Install configuration: ""
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/rosidl_interfaces/rov_comm
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_generator_c__visibility_control.h
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/embedded_data.h
+[9.131s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/vision_data.h
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rov_telemetry.h
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/base_command.h
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__struct.h
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.h
+[9.132s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__functions.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__functions.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__functions.c
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__struct.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__functions.c
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__functions.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.h
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__functions.c
+[9.133s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__functions.h
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__struct.h
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__struct.h
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__functions.c
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.h
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/library_path.sh
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/library_path.dsv
+[9.134s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_c.so
+[9.135s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_c.so" to ""
+[9.135s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.135s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.135s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.135s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.135s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_fastrtps_c.h
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_fastrtps_c.h
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_fastrtps_c.h
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_fastrtps_c.h
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_c.so
+[9.136s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_c.so" to ""
+[9.136s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.136s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/vision_data.hpp
+[9.136s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/base_command.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/embedded_data.hpp
+[9.137s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__traits.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__builder.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__struct.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__struct.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__builder.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.hpp
+[9.137s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__builder.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__traits.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__struct.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__traits.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__struct.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__traits.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__builder.hpp
+[9.138s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rov_telemetry.hpp
+[9.138s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.138s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.139s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_fastrtps_cpp.hpp
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/dds_fastrtps
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_fastrtps_cpp.hpp
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.139s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_cpp.so
+[9.140s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.140s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.140s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.140s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_introspection_c.h
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_introspection_c.h
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_introspection_c.h
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.c
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_introspection_c.h
+[9.140s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.c
+[9.141s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.c
+[9.141s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.c
+[9.141s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.141s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_c.so
+[9.141s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_c.so" to ""
+[9.141s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_c.so
+[9.142s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_c.so" to ""
+[9.142s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.142s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg
+[9.142s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail
+[9.142s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__type_support.cpp
+[9.142s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__type_support.cpp
+[9.142s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/base_command__rosidl_typesupport_introspection_cpp.hpp
+[9.142s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/embedded_data__rosidl_typesupport_introspection_cpp.hpp
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__type_support.cpp
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__type_support.cpp
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/vision_data__rosidl_typesupport_introspection_cpp.hpp
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm/msg/detail/rov_telemetry__rosidl_typesupport_introspection_cpp.hpp
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_cpp.so
+[9.143s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_introspection_cpp.so" to ""
+[9.143s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_cpp.so
+[9.144s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_typesupport_cpp.so" to ""
+[9.144s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/pythonpath.sh
+[9.144s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/pythonpath.dsv
+[9.144s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/dependency_links.txt
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/top_level.txt
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/SOURCES.txt
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm-1.0.0-py3.10.egg-info/PKG-INFO
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/__init__.py
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.145s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_introspection_c.c
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/_rov_comm_s.ep.rosidl_typesupport_c.c
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_embedded_data_s.c
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_rov_telemetry.py
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/__init__.py
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_base_command.py
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_base_command_s.c
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_rov_telemetry_s.c
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_embedded_data.py
+[9.146s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_vision_data_s.c
+[9.147s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_vision_data.py
+[9.147s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/librov_comm__rosidl_generator_py.so
+[9.186s] Listing '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/__init__.py'...
+[9.187s] Listing '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/__init__.py'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_base_command.py'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_embedded_data.py'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_rov_telemetry.py'...
+[9.187s] Compiling '/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/msg/_vision_data.py'...
+[9.192s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.192s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.192s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.192s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.193s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.193s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/local/lib/python3.10/dist-packages/rov_comm/rov_comm_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.193s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_py.so
+[9.193s] -- Set runtime path of "/home/emosver/emosver_rov/install/rov_comm/lib/librov_comm__rosidl_generator_py.so" to ""
+[9.193s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/rust_packages/rov_comm
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/Cargo.toml
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/lib.rs
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg.rs
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/src/msg/rmw.rs
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/rust/build.rs
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/RovTelemetry.idl
+[9.194s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/BaseCommand.idl
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/EmbeddedData.idl
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/VisionData.idl
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/RovTelemetry.msg
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/BaseCommand.msg
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/EmbeddedData.msg
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/msg/VisionData.msg
+[9.195s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm
+[9.195s] -- Up-to-date: /home/emosver/emosver_rov/install/rov_comm/include/rov_comm/rov_comm
+[9.195s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch/pix_comm.py
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/launch/rov_comm.py
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/package_run_dependencies/rov_comm
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/parent_prefix_path/rov_comm
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/ament_prefix_path.sh
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/ament_prefix_path.dsv
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/path.sh
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/environment/path.dsv
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.bash
+[9.196s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.sh
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.zsh
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/local_setup.dsv
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.dsv
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/ament_index/resource_index/packages/rov_comm
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cExport.cmake
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cExport-noconfig.cmake
+[9.197s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cExport.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_cppExport.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cExport.cmake
+[9.198s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cExport.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cExport-noconfig.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cppExport.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cppExport.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_comm__rosidl_typesupport_cppExport-noconfig.cmake
+[9.199s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_pyExport.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/export_rov_comm__rosidl_generator_pyExport-noconfig.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_libraries-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/ament_cmake_export_targets-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.200s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[9.201s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_commConfig.cmake
+[9.201s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/cmake/rov_commConfig-version.cmake
+[9.201s] -- Installing: /home/emosver/emosver_rov/install/rov_comm/share/rov_comm/package.xml
+[9.204s] Invoked command in '/home/emosver/emosver_rov/build/rov_comm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/emosver/emosver_rov/build/rov_comm

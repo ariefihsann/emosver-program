@@ -1,0 +1,9 @@
+{
+  "package_name": "rov_comm",
+  "non_idl_tuples": [
+    "/home/emosver/emosver_rov/rov_comm:msg/RovTelemetry.msg",
+    "/home/emosver/emosver_rov/rov_comm:msg/BaseCommand.msg",
+    "/home/emosver/emosver_rov/rov_comm:msg/EmbeddedData.msg",
+    "/home/emosver/emosver_rov/rov_comm:msg/VisionData.msg"
+  ]
+}

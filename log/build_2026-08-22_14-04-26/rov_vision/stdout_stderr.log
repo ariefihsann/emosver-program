@@ -1,0 +1,35 @@
+[ 20%] [34m[1mAutomatic MOC for target rov_vision_node[0m
+[ 20%] Built target rov_vision_node_autogen
+[35m[1mConsolidate compiler generated dependencies of target rov_vision_node[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/rov_vision_node.dir/src/rov_vision/rov_vision.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:[m[K In constructor ‘[01m[KRovVision::RovVision(int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:23:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   23 |         [01;35m[K.[m[Kdevice_id = 2,
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:24:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   24 |         [01;35m[K.[m[Ktopic = "cam1/compressed",
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:25:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   25 |         [01;35m[K.[m[Kframe_id = "cam1",
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:28:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   28 |         [01;35m[K.[m[Ktry_mjpeg_passthrough = false};
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:30:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   30 |         [01;35m[K.[m[Kdevice_id = 0, // 2
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:31:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   31 |         [01;35m[K.[m[Ktopic = "cam2/compressed",
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:32:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   32 |         [01;35m[K.[m[Kframe_id = "cam2",
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:33:9:[m[K [01;35m[Kwarning: [m[KC++ designated initializers only available with ‘[01m[K-std=c++20[m[K’ or ‘[01m[K-std=gnu++20[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+   33 |         [01;35m[K.[m[Ktry_mjpeg_passthrough = true};
+      |         [01;35m[K^[m[K
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:[m[K In member function ‘[01m[Kbool RovVision::openCamera(int)[m[K’:
+[01m[K/home/emosver/emosver_rov/rov_vision/src/rov_vision/rov_vision.cpp:241:15:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  241 |         [01;35m[Ksystem(cmd_auto_off.c_str())[m[K;
+      |         [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 60%] [32m[1mLinking CXX executable rov_vision_node[0m
+[100%] Built target rov_vision_node

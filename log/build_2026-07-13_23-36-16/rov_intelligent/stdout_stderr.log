@@ -1,0 +1,63 @@
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o[0m
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:94:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_THROTTLE[m[K’
+   94 | static constexpr int [01;31m[KCH_THROTTLE[m[K = 2;  // channel 3: vertical
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:83:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_THROTTLE[m[K’ previously defined here
+   83 | static constexpr int [01;36m[KCH_THROTTLE[m[K = 2; // channel 3: vertical
+      |                      [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:95:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_YAW[m[K’
+   95 | static constexpr int [01;31m[KCH_YAW[m[K      = 3;  // channel 4: yaw
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:84:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_YAW[m[K’ previously defined here
+   84 | static constexpr int [01;36m[KCH_YAW[m[K = 3;      // channel 4: yaw
+      |                      [01;36m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:96:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_FORWARD[m[K’
+   96 | static constexpr int [01;31m[KCH_FORWARD[m[K  = 4;  // channel 5: forward
+      |                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:85:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_FORWARD[m[K’ previously defined here
+   85 | static constexpr int [01;36m[KCH_FORWARD[m[K = 4;  // channel 5: forward
+      |                      [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:97:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_LATERAL[m[K’
+   97 | static constexpr int [01;31m[KCH_LATERAL[m[K  = 5;  // channel 6: lateral
+      |                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:86:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_LATERAL[m[K’ previously defined here
+   86 | static constexpr int [01;36m[KCH_LATERAL[m[K = 5;  // channel 6: lateral
+      |                      [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/home/emosver/emosver_rov/rov_intelligent/src/main.cpp:1[m[K:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:94:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_THROTTLE[m[K’
+   94 | static constexpr int [01;31m[KCH_THROTTLE[m[K = 2;  // channel 3: vertical
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:83:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_THROTTLE[m[K’ previously defined here
+   83 | static constexpr int [01;36m[KCH_THROTTLE[m[K = 2; // channel 3: vertical
+      |                      [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:95:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_YAW[m[K’
+   95 | static constexpr int [01;31m[KCH_YAW[m[K      = 3;  // channel 4: yaw
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:84:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_YAW[m[K’ previously defined here
+   84 | static constexpr int [01;36m[KCH_YAW[m[K = 3;      // channel 4: yaw
+      |                      [01;36m[K^~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:96:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_FORWARD[m[K’
+   96 | static constexpr int [01;31m[KCH_FORWARD[m[K  = 4;  // channel 5: forward
+      |                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:85:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_FORWARD[m[K’ previously defined here
+   85 | static constexpr int [01;36m[KCH_FORWARD[m[K = 4;  // channel 5: forward
+      |                      [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:97:22:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kconstexpr const int CH_LATERAL[m[K’
+   97 | static constexpr int [01;31m[KCH_LATERAL[m[K  = 5;  // channel 6: lateral
+      |                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.hpp:86:22:[m[K [01;36m[Knote: [m[K‘[01m[Kconstexpr const int CH_LATERAL[m[K’ previously defined here
+   86 | static constexpr int [01;36m[KCH_LATERAL[m[K = 5;  // channel 6: lateral
+      |                      [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:813:32:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’
+  813 | mavros_msgs::msg::OverrideRCIn [01;31m[KRovIntelligent[m[K::buildRCOverride(
+      |                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:766:32:[m[K [01;36m[Knote: [m[K‘[01m[Kmavros_msgs::msg::OverrideRCIn RovIntelligent::buildRCOverride(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’ previously defined here
+  766 | mavros_msgs::msg::OverrideRCIn [01;36m[KRovIntelligent[m[K::buildRCOverride(
+      |                                [01;36m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:76: CMakeFiles/rov_intelligent_node.dir/src/main.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

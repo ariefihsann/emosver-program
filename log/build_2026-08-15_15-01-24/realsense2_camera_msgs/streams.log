@@ -1,0 +1,24 @@
+[0.026s] Invoking command in '/home/emosver/emosver_rov/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/realsense2_camera_msgs -- -j4 -l4
+[0.121s] [  3%] Built target realsense2_camera_msgs__cpp
+[0.121s] [ 12%] Built target realsense2_camera_msgs__rosidl_generator_c
+[0.124s] [ 14%] Built target realsense2_camera_msgs__rs
+[0.161s] [ 14%] Built target ament_cmake_python_copy_realsense2_camera_msgs
+[0.166s] [ 35%] Built target realsense2_camera_msgs__rosidl_typesupport_c
+[0.167s] [ 26%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c
+[0.208s] [ 46%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c
+[0.241s] [ 57%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp
+[0.249s] [ 67%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp
+[0.251s] [ 78%] Built target realsense2_camera_msgs__rosidl_typesupport_cpp
+[0.278s] [ 78%] Built target realsense2_camera_msgs
+[0.326s] [ 80%] Built target realsense2_camera_msgs__py
+[0.390s] [ 89%] Built target realsense2_camera_msgs__rosidl_generator_py
+[0.431s] [ 92%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.439s] [ 96%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext
+[0.443s] [100%] Built target realsense2_camera_msgs__rosidl_typesupport_c__pyext
+[0.573s] running egg_info
+[0.575s] writing realsense2_camera_msgs.egg-info/PKG-INFO
+[0.575s] writing dependency_links to realsense2_camera_msgs.egg-info/dependency_links.txt
+[0.575s] writing top-level names to realsense2_camera_msgs.egg-info/top_level.txt
+[0.578s] reading manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[0.579s] writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[0.613s] [100%] Built target ament_cmake_python_build_realsense2_camera_msgs_egg

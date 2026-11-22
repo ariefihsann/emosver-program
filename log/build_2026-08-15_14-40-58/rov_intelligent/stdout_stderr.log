@@ -1,0 +1,9 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In lambda function:
+[01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:145:79:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct RovIntelligent::RealsenseData[m[K’ has no member named ‘[01m[Kposy[m[K’; did you mean ‘[01m[Kpos_y[m[K’?
+  145 | out << "REALSENSE: " << rs_data_.pos_x << " | " << rs_data_.[01;31m[Kposy[m[K << " | " << rs_data_.pos_z << std::endl;
+      |                                                             [01;31m[K^~~~[m[K
+      |                                                             [32m[Kpos_y[m[K
+gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

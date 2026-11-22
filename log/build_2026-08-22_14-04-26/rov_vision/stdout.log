@@ -1,0 +1,6 @@
+[ 20%] [34m[1mAutomatic MOC for target rov_vision_node[0m
+[ 20%] Built target rov_vision_node_autogen
+[35m[1mConsolidate compiler generated dependencies of target rov_vision_node[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/rov_vision_node.dir/src/rov_vision/rov_vision.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable rov_vision_node[0m
+[100%] Built target rov_vision_node

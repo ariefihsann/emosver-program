@@ -1,0 +1,34 @@
+[0.018s] Invoking command in '/home/emosver/emosver_rov/build/rov_strategy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4
+[0.074s] [35m[1mConsolidate compiler generated dependencies of target rov_strategy_node[0m
+[0.117s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o[0m
+[3.725s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid strategy_init()[m[K’:
+[3.725s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:48:42:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.726s]    48 |         printf("call_back_test_rc_pub\n")[01;31m[K;[m[K
+[3.726s]       |                                          [01;31m[K^[m[K
+[3.726s]       |                                          [32m[K)[m[K
+[3.726s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:46:61:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.726s]    46 |     g_node->create_publisher<mavros_msgs::msg::OverrideRCIn>[01;36m[K([m[K
+[3.726s]       |                                                             [01;36m[K^[m[K
+[3.726s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:49:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K)[m[K’ token
+[3.726s]    49 |         10[01;31m[K)[m[K;
+[3.726s]       |           [01;31m[K^[m[K
+[3.726s]       |           [32m[K;[m[K
+[3.726s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:49:9:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.727s]    49 |         [01;35m[K10[m[K);
+[3.727s]       |         [01;35m[K^~[m[K
+[3.736s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid wait_sec(float, int)[m[K’:
+[3.736s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:111:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.736s]   111 | void wait_sec([01;35m[Kfloat sec[m[K, int step) {
+[3.736s]       |               [01;35m[K~~~~~~^~~[m[K
+[3.743s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid rov_target_depth(float, int)[m[K’:
+[3.744s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:124:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_rc_channels[m[K’ was not declared in this scope
+[3.744s]   124 |     [01;31m[Kset_rc_channels[m[K(
+[3.744s]       |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[3.903s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:[m[K In function ‘[01m[Kvoid set_rc_channels(uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t, uint16_t)[m[K’:
+[3.903s] [01m[K/home/emosver/emosver_rov/rov_strategy/src/strategy.cpp:279:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krc_override_pub[m[K’ was not declared in this scope
+[3.903s]   279 |     [01;31m[Krc_override_pub[m[K->publish(rc);
+[3.903s]       |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[9.812s] gmake[2]: *** [CMakeFiles/rov_strategy_node.dir/build.make:90: CMakeFiles/rov_strategy_node.dir/src/strategy.cpp.o] Error 1
+[9.812s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_strategy_node.dir/all] Error 2
+[9.813s] gmake: *** [Makefile:146: all] Error 2
+[9.815s] Invoked command in '/home/emosver/emosver_rov/build/rov_strategy' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_strategy -- -j4 -l4

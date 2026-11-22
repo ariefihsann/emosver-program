@@ -1,0 +1,6 @@
+[0.113s] Invoking command in '/home/guntur/emosver_rov/build/rov_embedded': /usr/local/bin/cmake --build /home/guntur/emosver_rov/build/rov_embedded -- -j4 -l4
+[0.114s] [0mCMake Error: The current CMakeCache.txt directory /home/guntur/emosver_rov/build/rov_embedded/CMakeCache.txt is different than the directory /home/emosver/emosver_rov/build/rov_embedded where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.151s] [0mCMake Error: The source directory "/home/emosver/emosver_rov/rov_embedded" does not exist.
+[0.151s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.153s] gmake: *** [Makefile:294: cmake_check_build_system] Error 1
+[0.154s] Invoked command in '/home/guntur/emosver_rov/build/rov_embedded' returned '2': /usr/local/bin/cmake --build /home/guntur/emosver_rov/build/rov_embedded -- -j4 -l4

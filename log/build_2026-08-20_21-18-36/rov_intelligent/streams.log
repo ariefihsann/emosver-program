@@ -1,0 +1,23 @@
+[0.016s] Invoking command in '/home/emosver/emosver_rov/build/rov_intelligent': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
+[0.099s] [ 33%] [32mBuilding CXX object CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o[0m
+[3.286s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::callbackCommand(rov_comm::msg::BaseCommand_<std::allocator<void> >::SharedPtr)[m[K’:
+[3.286s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:355:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kl1[m[K’
+[3.286s]   355 |     if (cmd_data_.[01;31m[Kl1[m[K)
+[3.286s]       |                   [01;31m[K^~[m[K
+[3.286s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:358:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kr1[m[K’
+[3.286s]   358 |     if (cmd_data_.[01;31m[Kr1[m[K)
+[3.287s]       |                   [01;31m[K^~[m[K
+[3.287s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:361:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kl3[m[K’
+[3.287s]   361 |     if (cmd_data_.[01;31m[Kl3[m[K)
+[3.287s]       |                   [01;31m[K^~[m[K
+[3.287s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:364:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct CommandData[m[K’ has no member named ‘[01m[Kr3[m[K’
+[3.287s]   364 |     if(cmd_data_.[01;31m[Kr3[m[K)
+[3.287s]       |                  [01;31m[K^~[m[K
+[3.297s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:[m[K In member function ‘[01m[Kvoid RovIntelligent::onStatsLog()[m[K’:
+[3.297s] [01m[K/home/emosver/emosver_rov/rov_intelligent/src/intelligent.cpp:679:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.297s]   679 |     auto [01;35m[Kmode[m[K = current_mission_.load(std::memory_order_relaxed);
+[3.297s]       |          [01;35m[K^~~~[m[K
+[7.618s] gmake[2]: *** [CMakeFiles/rov_intelligent_node.dir/build.make:90: CMakeFiles/rov_intelligent_node.dir/src/intelligent.cpp.o] Error 1
+[7.619s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rov_intelligent_node.dir/all] Error 2
+[7.619s] gmake: *** [Makefile:146: all] Error 2
+[7.621s] Invoked command in '/home/emosver/emosver_rov/build/rov_intelligent' returned '2': CMAKE_PREFIX_PATH=/home/emosver/emosver_rov/install/rov_comm:/home/emosver/emosver_rov/install/rov_vision:/home/emosver/emosver_rov/install/rov_strategy:/home/emosver/emosver_rov/install/rov_pixhawk:/home/emosver/emosver_rov/install/rov_intelligent:/home/emosver/emosver_rov/install/rov_embedded:/home/emosver/emosver_rov/install/realsense2_description:/home/emosver/emosver_rov/install/realsense2_camera:/home/emosver/emosver_rov/install/realsense2_camera_msgs:/home/emosver/teknofest_2026/install/test:/home/emosver/teknofest_2026/install/rov_control:/home/emosver/teknofest_2026/install/rov_comms:/home/emosver/teknofest_2026/install/joystick:/home/emosver/teknofest_2026/install/embedded:/opt/ros/humble /usr/bin/cmake --build /home/emosver/emosver_rov/build/rov_intelligent -- -j4 -l4
